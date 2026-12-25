@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Crystal_Fire.label>烈焰以太水晶</TM_EA_Crystal_Fire.label>
+  <TM_EA_Crystal_Fire.description>在烈焰以太（火焰或 45°C+ 室温）中凝结的纯净魔力。可用于火焰魔杖、法杖及火球术卷轴的替代配方。</TM_EA_Crystal_Fire.description>
+  <TM_EA_Crystal_Frost.label>冰霜以太水晶</TM_EA_Crystal_Frost.label>
+  <TM_EA_Crystal_Frost.description>在冰霜以太（−10°C 及以下室温或强降雪）中凝结的纯净魔力。可用于寒冰魔杖、凛冬之治以及冰霜碎片卷轴/法杖。</TM_EA_Crystal_Frost.description>
+  <TM_EA_Crystal_Lightning.label>雷霆以太水晶</TM_EA_Crystal_Lightning.label>
+  <TM_EA_Crystal_Lightning.description>在雷击后或避雷针旁凝结的纯净魔力。可用于闪电魔杖、闪电术卷轴与法杖。</TM_EA_Crystal_Lightning.description>
+  <TM_EA_Crystal_Gale.label>疾风以太水晶</TM_EA_Crystal_Gale.label>
+  <TM_EA_Crystal_Gale.description>在强风中凝结的纯净魔力。用于制作疾风冲击卷轴与法杖。</TM_EA_Crystal_Gale.description>
+  <TM_EA_LightningRod.label>奥术避雷针</TM_EA_LightningRod.label>
+  <TM_EA_LightningRod.description>接地的铜钢尖塔，在雷暴中吸引闪电（半径 22 格内 65% 几率）并积聚雷霆以太云团。建议建在以太结晶器旁。</TM_EA_LightningRod.description>
+  <TM_EA_CastScroll_Frost.label>冰霜碎片卷轴</TM_EA_CastScroll_Frost.label>
+  <TM_EA_CastScroll_Frost.description>基于冰霜以太的一次性卷轴。发射一枚冰霜碎片（16 点冻伤伤害、寒冷效果与冰霜以太云团）。无需法力或学习。</TM_EA_CastScroll_Frost.description>
+  <TM_EA_SpellStaff_Frost.label>充能冰霜碎片法杖</TM_EA_SpellStaff_Frost.label>
+  <TM_EA_SpellStaff_Frost.description>拥有 10 次冰霜碎片充能的法杖。无需法力或学习。</TM_EA_SpellStaff_Frost.description>
+  <TM_EA_CastScroll_Gale.label>疾风冲击卷轴</TM_EA_CastScroll_Gale.label>
+  <TM_EA_CastScroll_Gale.description>基于疾风以太的一次性卷轴。击退敌人、扑灭火焰并驱散瘴气。无需法力或学习。</TM_EA_CastScroll_Gale.description>
+  <TM_EA_SpellStaff_Gale.label>充能疾风冲击法杖</TM_EA_SpellStaff_Gale.label>
+  <TM_EA_SpellStaff_Gale.description>拥有 10 次疾风冲击充能的法杖。无需法力或学习。</TM_EA_SpellStaff_Gale.description>
+</LanguageData>

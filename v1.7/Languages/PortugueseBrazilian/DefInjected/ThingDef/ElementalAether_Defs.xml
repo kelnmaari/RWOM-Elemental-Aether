@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Crystal_Fire.label>piro-cristal de éter</TM_EA_Crystal_Fire.label>
+  <TM_EA_Crystal_Fire.description>Mana Puro condensado em éter ígneo (por fogo ou salas a 45°C+). Usado em receitas alternativas de varinhas de fogo, cajados e pergaminhos de bola de fogo.</TM_EA_Crystal_Fire.description>
+  <TM_EA_Crystal_Frost.label>crio-cristal de éter</TM_EA_Crystal_Frost.label>
+  <TM_EA_Crystal_Frost.description>Mana Puro condensado em éter frio (salas a −10°C ou menos, ou nevasca intensa). Usado em varinhas de gelo, Winter's Reign e pergaminhos/cajados de fragmento de gelo.</TM_EA_Crystal_Frost.description>
+  <TM_EA_Crystal_Lightning.label>cristal de éter de tempestade</TM_EA_Crystal_Lightning.label>
+  <TM_EA_Crystal_Lightning.description>Mana Puro condensado após quedas de raios ou perto de um para-raios. Usado em varinhas, pergaminhos e cajados de relâmpago.</TM_EA_Crystal_Lightning.description>
+  <TM_EA_Crystal_Gale.label>cristal de éter de vendaval</TM_EA_Crystal_Gale.label>
+  <TM_EA_Crystal_Gale.description>Mana Puro condensado sob ventos fortes. Usado para criar pergaminhos e cajados de rajada de vendaval.</TM_EA_Crystal_Gale.description>
+  <TM_EA_LightningRod.label>para-raios arcano</TM_EA_LightningRod.label>
+  <TM_EA_LightningRod.description>Uma haste aterrada de cobre e aço que atrai raios durante tempestades (65% de chance em um raio de 22 células) e acumula uma nuvem de éter de tempestade. Posicione perto de um cristalizador de éter.</TM_EA_LightningRod.description>
+  <TM_EA_CastScroll_Frost.label>pergaminho de fragmento de gelo</TM_EA_CastScroll_Frost.label>
+  <TM_EA_CastScroll_Frost.description>Pergaminho de uso único baseado em crio-éter. Lança um fragmento de gelo (16 de dano de congelamento, resfriamento e nuvem de crio-éter). Não requer mana nem aprendizado.</TM_EA_CastScroll_Frost.description>
+  <TM_EA_SpellStaff_Frost.label>cajado carregado de fragmento de gelo</TM_EA_SpellStaff_Frost.label>
+  <TM_EA_SpellStaff_Frost.description>Um cajado com 10 cargas de fragmento de gelo. Não requer mana nem aprendizado.</TM_EA_SpellStaff_Frost.description>
+  <TM_EA_CastScroll_Gale.label>pergaminho de rajada de vendaval</TM_EA_CastScroll_Gale.label>
+  <TM_EA_CastScroll_Gale.description>Pergaminho de uso único baseado em éter de vendaval. Empurra inimigos, apaga incêndios e dissipa miasma. Não requer mana nem aprendizado.</TM_EA_CastScroll_Gale.description>
+  <TM_EA_SpellStaff_Gale.label>cajado carregado de rajada de vendaval</TM_EA_SpellStaff_Gale.label>
+  <TM_EA_SpellStaff_Gale.description>Um cajado com 10 cargas de rajada de vendaval. Não requer mana nem aprendizado.</TM_EA_SpellStaff_Gale.description>
+</LanguageData>

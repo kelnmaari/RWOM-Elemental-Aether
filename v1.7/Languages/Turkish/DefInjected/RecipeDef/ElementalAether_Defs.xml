@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_MakeScroll_Frost.label>buz parçası parşömeni</TM_EA_MakeScroll_Frost.label>
+  <TM_EA_MakeScroll_Frost.jobString>buz parçası parşömeni üretiyor.</TM_EA_MakeScroll_Frost.jobString>
+  <TM_EA_MakeStaff_Frost.label>buz parçası asası</TM_EA_MakeStaff_Frost.label>
+  <TM_EA_MakeStaff_Frost.jobString>buz parçası asası üretiyor.</TM_EA_MakeStaff_Frost.jobString>
+  <TM_EA_MakeScroll_Gale.label>rüzgâr patlaması parşömeni</TM_EA_MakeScroll_Gale.label>
+  <TM_EA_MakeScroll_Gale.jobString>rüzgâr patlaması parşömeni üretiyor.</TM_EA_MakeScroll_Gale.jobString>
+  <TM_EA_MakeStaff_Gale.label>rüzgâr patlaması asası</TM_EA_MakeStaff_Gale.label>
+  <TM_EA_MakeStaff_Gale.jobString>rüzgâr patlaması asası üretiyor.</TM_EA_MakeStaff_Gale.jobString>
+  <TM_EA_AltFireWand.label>ateş değneği (piro kristal)</TM_EA_AltFireWand.label>
+  <TM_EA_AltIceWand.label>buz değneği (kriyo kristal)</TM_EA_AltIceWand.label>
+  <TM_EA_AltLightningWand.label>yıldırım değneği (fırtına kristali)</TM_EA_AltLightningWand.label>
+  <TM_EA_AltBlazingStaff.label>alevli kudret asası (piro kristaller)</TM_EA_AltBlazingStaff.label>
+  <TM_EA_AltWinterStaff.label>Winter's Reign (kriyo kristaller)</TM_EA_AltWinterStaff.label>
+  <TM_EA_AltFireballScroll.label>ateş topu parşömeni (piro kristal)</TM_EA_AltFireballScroll.label>
+  <TM_EA_AltFireballStaff.label>ateş topu asası (piro kristaller)</TM_EA_AltFireballStaff.label>
+  <TM_EA_AltLightningScroll.label>yıldırım parşömeni (fırtına kristali)</TM_EA_AltLightningScroll.label>
+  <TM_EA_AltLightningStaff.label>yıldırım asası (fırtına kristalleri)</TM_EA_AltLightningStaff.label>
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Crystal_Fire.label>炎エーテル結晶</TM_EA_Crystal_Fire.label>
+  <TM_EA_Crystal_Fire.description>炎エーテル（火災や45℃以上の室内）で凝縮された純粋マナ。炎のワンド・杖・ファイアボールの巻物の代替レシピに使用できます。</TM_EA_Crystal_Fire.description>
+  <TM_EA_Crystal_Frost.label>氷エーテル結晶</TM_EA_Crystal_Frost.label>
+  <TM_EA_Crystal_Frost.description>氷エーテル（−10℃以下の室内や豪雪）で凝縮された純粋マナ。氷のワンド、Winter's Reign、氷片の巻物・杖に使用できます。</TM_EA_Crystal_Frost.description>
+  <TM_EA_Crystal_Lightning.label>雷エーテル結晶</TM_EA_Crystal_Lightning.label>
+  <TM_EA_Crystal_Lightning.description>落雷後や避雷針の近くで凝縮された純粋マナ。雷のワンド、ライトニングの巻物・杖に使用できます。</TM_EA_Crystal_Lightning.description>
+  <TM_EA_Crystal_Gale.label>風エーテル結晶</TM_EA_Crystal_Gale.label>
+  <TM_EA_Crystal_Gale.description>強風下で凝縮された純粋マナ。突風の巻物・杖の作成に使用できます。</TM_EA_Crystal_Gale.description>
+  <TM_EA_LightningRod.label>魔導避雷針</TM_EA_LightningRod.label>
+  <TM_EA_LightningRod.description>雷雨時に落雷を引き寄せ（半径22セル内で65%）、雷エーテルの雲を蓄積する接地式の銅鋼製尖塔。エーテル結晶化装置の近くに設置してください。</TM_EA_LightningRod.description>
+  <TM_EA_CastScroll_Frost.label>氷片の巻物</TM_EA_CastScroll_Frost.label>
+  <TM_EA_CastScroll_Frost.description>氷エーテルを用いた使い切りの巻物。氷片を放ちます（凍傷ダメージ16・冷却・氷エーテル生成）。マナや習得は不要です。</TM_EA_CastScroll_Frost.description>
+  <TM_EA_SpellStaff_Frost.label>氷片の魔杖</TM_EA_SpellStaff_Frost.label>
+  <TM_EA_SpellStaff_Frost.description>氷片を10回発動できる杖。マナや習得は不要です。</TM_EA_SpellStaff_Frost.description>
+  <TM_EA_CastScroll_Gale.label>突風の巻物</TM_EA_CastScroll_Gale.label>
+  <TM_EA_CastScroll_Gale.description>風エーテルを用いた使い切りの巻物。敵を押し戻し、火災を消し、瘴気を晴らします。マナや習得は不要です。</TM_EA_CastScroll_Gale.description>
+  <TM_EA_SpellStaff_Gale.label>突風の魔杖</TM_EA_SpellStaff_Gale.label>
+  <TM_EA_SpellStaff_Gale.description>突風を10回発動できる杖。マナや習得は不要です。</TM_EA_SpellStaff_Gale.description>
+</LanguageData>

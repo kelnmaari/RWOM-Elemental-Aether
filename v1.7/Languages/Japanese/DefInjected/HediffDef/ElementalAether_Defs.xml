@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_FireAetherHD.label>炎エーテル</TM_EA_FireAetherHD.label>
+  <TM_EA_FireAetherHD.description>炎のエーテルは体を温め戦闘感覚を研ぎ澄ますが、過飽和すると火傷を負わせます。</TM_EA_FireAetherHD.description>
+  <TM_EA_FireAetherHD.stages.0.label>温かな熱気</TM_EA_FireAetherHD.stages.0.label>
+  <TM_EA_FireAetherHD.stages.1.label>灼熱の飽和</TM_EA_FireAetherHD.stages.1.label>
+  <TM_EA_FrostAetherHD.label>氷エーテル</TM_EA_FrostAetherHD.label>
+  <TM_EA_FrostAetherHD.description>冷気のエーテルは暑さから身を守り食品の腐敗を遅らせますが、過飽和すると動きを鈍らせます。</TM_EA_FrostAetherHD.description>
+  <TM_EA_FrostAetherHD.stages.0.label>清らかな冷気</TM_EA_FrostAetherHD.stages.0.label>
+  <TM_EA_FrostAetherHD.stages.1.label>極寒の飽和</TM_EA_FrostAetherHD.stages.1.label>
+  <TM_EA_LightningAetherHD.label>雷エーテル</TM_EA_LightningAetherHD.label>
+  <TM_EA_LightningAetherHD.description>静電気の帯電は移動と作業を速めますが、過飽和すると集中力を乱します。</TM_EA_LightningAetherHD.description>
+  <TM_EA_LightningAetherHD.stages.0.label>静電帯電</TM_EA_LightningAetherHD.stages.0.label>
+  <TM_EA_LightningAetherHD.stages.1.label>アーク過負荷</TM_EA_LightningAetherHD.stages.1.label>
+  <TM_EA_GaleAetherHD.label>風エーテル</TM_EA_GaleAetherHD.label>
+  <TM_EA_GaleAetherHD.description>追い風のエーテル流は走行を速め蒸気を吹き飛ばしますが、極まると照準をわずかに乱します。</TM_EA_GaleAetherHD.description>
+  <TM_EA_GaleAetherHD.stages.0.label>追い風</TM_EA_GaleAetherHD.stages.0.label>
+  <TM_EA_GaleAetherHD.stages.1.label>烈風</TM_EA_GaleAetherHD.stages.1.label>
+</LanguageData>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_MakeScroll_Frost.label>сувій крижаного уламка</TM_EA_MakeScroll_Frost.label>
+  <TM_EA_MakeScroll_Frost.jobString>створює сувій крижаного уламка.</TM_EA_MakeScroll_Frost.jobString>
+  <TM_EA_MakeStaff_Frost.label>посох крижаного уламка</TM_EA_MakeStaff_Frost.label>
+  <TM_EA_MakeStaff_Frost.jobString>створює посох крижаного уламка.</TM_EA_MakeStaff_Frost.jobString>
+  <TM_EA_MakeScroll_Gale.label>сувій пориву вітру</TM_EA_MakeScroll_Gale.label>
+  <TM_EA_MakeScroll_Gale.jobString>створює сувій пориву вітру.</TM_EA_MakeScroll_Gale.jobString>
+  <TM_EA_MakeStaff_Gale.label>посох пориву вітру</TM_EA_MakeStaff_Gale.label>
+  <TM_EA_MakeStaff_Gale.jobString>створює посох пориву вітру.</TM_EA_MakeStaff_Gale.jobString>
+  <TM_EA_AltFireWand.label>жезл вогню (піро-кристал)</TM_EA_AltFireWand.label>
+  <TM_EA_AltIceWand.label>жезл льоду (кріо-кристал)</TM_EA_AltIceWand.label>
+  <TM_EA_AltLightningWand.label>жезл блискавок (грозовий кристал)</TM_EA_AltLightningWand.label>
+  <TM_EA_AltBlazingStaff.label>посох палкої могутності (піро-кристали)</TM_EA_AltBlazingStaff.label>
+  <TM_EA_AltWinterStaff.label>Winter's Reign (кріо-кристали)</TM_EA_AltWinterStaff.label>
+  <TM_EA_AltFireballScroll.label>сувій вогняної кулі (піро-кристал)</TM_EA_AltFireballScroll.label>
+  <TM_EA_AltFireballStaff.label>посох вогняної кулі (піро-кристали)</TM_EA_AltFireballStaff.label>
+  <TM_EA_AltLightningScroll.label>сувій блискавки (грозовий кристал)</TM_EA_AltLightningScroll.label>
+  <TM_EA_AltLightningStaff.label>посох блискавки (грозові кристали)</TM_EA_AltLightningStaff.label>
+</LanguageData>

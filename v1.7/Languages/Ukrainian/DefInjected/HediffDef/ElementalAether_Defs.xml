@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_FireAetherHD.label>піро-ефір</TM_EA_FireAetherHD.label>
+  <TM_EA_FireAetherHD.description>Вогняний ефір зігріває тіло й загострює бій, але за перенасичення обпікає.</TM_EA_FireAetherHD.description>
+  <TM_EA_FireAetherHD.stages.0.label>теплий жар</TM_EA_FireAetherHD.stages.0.label>
+  <TM_EA_FireAetherHD.stages.1.label>обпалююче насичення</TM_EA_FireAetherHD.stages.1.label>
+  <TM_EA_FrostAetherHD.label>кріо-ефір</TM_EA_FrostAetherHD.label>
+  <TM_EA_FrostAetherHD.description>Холодний ефір захищає від спеки й сповільнює псування їжі, але за перенасичення сковує.</TM_EA_FrostAetherHD.description>
+  <TM_EA_FrostAetherHD.stages.0.label>свіжий холод</TM_EA_FrostAetherHD.stages.0.label>
+  <TM_EA_FrostAetherHD.stages.1.label>крижане насичення</TM_EA_FrostAetherHD.stages.1.label>
+  <TM_EA_LightningAetherHD.label>грозовий ефір</TM_EA_LightningAetherHD.label>
+  <TM_EA_LightningAetherHD.description>Статичний заряд прискорює рухи й роботу, але за перенасичення б’є по концентрації.</TM_EA_LightningAetherHD.description>
+  <TM_EA_LightningAetherHD.stages.0.label>статичний заряд</TM_EA_LightningAetherHD.stages.0.label>
+  <TM_EA_LightningAetherHD.stages.1.label>дугове перевантаження</TM_EA_LightningAetherHD.stages.1.label>
+  <TM_EA_GaleAetherHD.label>вітровий ефір</TM_EA_GaleAetherHD.label>
+  <TM_EA_GaleAetherHD.description>Попутний ефірний потік прискорює біг і розсіює випари, злегка заважаючи прицілюванню на піку.</TM_EA_GaleAetherHD.description>
+  <TM_EA_GaleAetherHD.stages.0.label>попутний вітер</TM_EA_GaleAetherHD.stages.0.label>
+  <TM_EA_GaleAetherHD.stages.1.label>шквальний вітер</TM_EA_GaleAetherHD.stages.1.label>
+</LanguageData>

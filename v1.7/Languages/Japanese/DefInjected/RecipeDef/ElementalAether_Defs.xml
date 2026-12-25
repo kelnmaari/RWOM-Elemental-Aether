@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_MakeScroll_Frost.label>氷片の巻物</TM_EA_MakeScroll_Frost.label>
+  <TM_EA_MakeScroll_Frost.jobString>氷片の巻物を作成中。</TM_EA_MakeScroll_Frost.jobString>
+  <TM_EA_MakeStaff_Frost.label>氷片の杖</TM_EA_MakeStaff_Frost.label>
+  <TM_EA_MakeStaff_Frost.jobString>氷片の杖を作成中。</TM_EA_MakeStaff_Frost.jobString>
+  <TM_EA_MakeScroll_Gale.label>突風の巻物</TM_EA_MakeScroll_Gale.label>
+  <TM_EA_MakeScroll_Gale.jobString>突風の巻物を作成中。</TM_EA_MakeScroll_Gale.jobString>
+  <TM_EA_MakeStaff_Gale.label>突風の杖</TM_EA_MakeStaff_Gale.label>
+  <TM_EA_MakeStaff_Gale.jobString>突風の杖を作成中。</TM_EA_MakeStaff_Gale.jobString>
+  <TM_EA_AltFireWand.label>炎のワンド（炎結晶）</TM_EA_AltFireWand.label>
+  <TM_EA_AltIceWand.label>氷のワンド（氷結晶）</TM_EA_AltIceWand.label>
+  <TM_EA_AltLightningWand.label>雷のワンド（雷結晶）</TM_EA_AltLightningWand.label>
+  <TM_EA_AltBlazingStaff.label>業火の杖（炎結晶）</TM_EA_AltBlazingStaff.label>
+  <TM_EA_AltWinterStaff.label>Winter's Reign（氷結晶）</TM_EA_AltWinterStaff.label>
+  <TM_EA_AltFireballScroll.label>ファイアボールの巻物（炎結晶）</TM_EA_AltFireballScroll.label>
+  <TM_EA_AltFireballStaff.label>ファイアボールの杖（炎結晶）</TM_EA_AltFireballStaff.label>
+  <TM_EA_AltLightningScroll.label>ライトニングの巻物（雷結晶）</TM_EA_AltLightningScroll.label>
+  <TM_EA_AltLightningStaff.label>ライトニングの杖（雷結晶）</TM_EA_AltLightningStaff.label>
+</LanguageData>

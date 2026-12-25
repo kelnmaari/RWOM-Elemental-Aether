@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Fire>Piro</TM_EA_Fire>
+  <TM_EA_Frost>Crio</TM_EA_Frost>
+  <TM_EA_Lightning>Tempestade</TM_EA_Lightning>
+  <TM_EA_Gale>Vendaval</TM_EA_Gale>
+  <TM_EA_None>Nenhum</TM_EA_None>
+  <TM_EA_CrystInfuseOn>Elemental: Automático</TM_EA_CrystInfuseOn>
+  <TM_EA_CrystPureOnly>Elemental: Apenas puro</TM_EA_CrystPureOnly>
+  <TM_EA_CrystInfuseDesc>Quando Automático está ativado, lotes de Mana Puro concluídos dentro de um bolsão forte de éter elemental (25%+) são infundidos em um Cristal Piro, Crio, Tempestade ou Vendaval em vez de um Cristal de Mana Puro.</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInspectReady>Éter elemental: {0} ({1}%) — o próximo cristal puro será infundido</TM_EA_CrystInspectReady>
+  <TM_EA_CrystInspectLow>Éter elemental: {0} ({1}%) — abaixo do limite de 25%</TM_EA_CrystInspectLow>
+  <TM_EA_CrystInspectPureOnly>Éter elemental: {0} ({1}%) — modo apenas puro</TM_EA_CrystInspectPureOnly>
+  <TM_EA_LightningRod_Inspect>Raios absorvidos: {0} (raio de atração: {1} células)</TM_EA_LightningRod_Inspect>
+  <TM_EA_OverlayTooltip>Alternar sobreposição de Éter Elemental (Piro / Crio / Tempestade / Vendaval).</TM_EA_OverlayTooltip>
+  <TM_EA_CastFrost>Fragmento de Gelo ({0})</TM_EA_CastFrost>
+  <TM_EA_CastFrostDesc>Lança um Fragmento de Gelo que causa dano de congelamento, resfria peões próximos e cria Éter Crio.</TM_EA_CastFrostDesc>
+  <TM_EA_CastGale>Rajada de Vendaval ({0})</TM_EA_CastGale>
+  <TM_EA_CastGaleDesc>Libera uma rajada de vento que empurra peões para trás, apaga incêndios e deixa Éter de Vendaval para dissipar miasma.</TM_EA_CastGaleDesc>
+  <TM_EA_UsesLeft>Cargas restantes: {0} / {1}</TM_EA_UsesLeft>
+  <TM_EA_Set_Enabled>Ativar simulação de Éter Elemental</TM_EA_Set_Enabled>
+  <TM_EA_Set_ShowInImp>Mostrar Éter Elemental na aba "Impurezas" do Fluxo de Éter</TM_EA_Set_ShowInImp>
+  <TM_EA_Set_Infuse>Infundir Cristalizador de Éter original (lotes puros)</TM_EA_Set_Infuse>
+  <TM_EA_Set_Exposure>Aplicar efeitos de exposição elemental em peões</TM_EA_Set_Exposure>
+  <TM_EA_Set_Spoilage>Éter Crio retarda a deterioração de alimentos frescos</TM_EA_Set_Spoilage>
+  <TM_EA_Set_HotTemp>Limite de temperatura de sala Piro: {0}C</TM_EA_Set_HotTemp>
+  <TM_EA_Set_ColdTemp>Limite de temperatura de sala Crio: {0}C</TM_EA_Set_ColdTemp>
+  <TM_EA_Set_Wind>Limite de vento forte para Vendaval: {0}</TM_EA_Set_Wind>
+  <TM_EA_Set_EmitMult>Multiplicador da taxa de emissão: x{0}</TM_EA_Set_EmitMult>
+  <TM_EA_Set_Opacity>Opacidade da sobreposição: {0}%</TM_EA_Set_Opacity>
+  <TM_EA_Set_Reset>Restaurar padrões</TM_EA_Set_Reset>
+</LanguageData>

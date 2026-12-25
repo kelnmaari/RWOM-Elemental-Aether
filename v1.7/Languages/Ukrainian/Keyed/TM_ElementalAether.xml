@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Fire>Піро</TM_EA_Fire>
+  <TM_EA_Frost>Кріо</TM_EA_Frost>
+  <TM_EA_Lightning>Гроза</TM_EA_Lightning>
+  <TM_EA_Gale>Вітер</TM_EA_Gale>
+  <TM_EA_None>Немає</TM_EA_None>
+  <TM_EA_CrystInfuseOn>Стихія: авто</TM_EA_CrystInfuseOn>
+  <TM_EA_CrystPureOnly>Стихія: лише чиста</TM_EA_CrystPureOnly>
+  <TM_EA_CrystInfuseDesc>Коли ввімкнено «Авто», партії Чистої мани, завершені в сильній кишені стихійного ефіру (25%+), насичуються й перетворюються на піро-, кріо-, грозовий або вітровий кристал замість кристалу чистої мани.</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInspectReady>Стихійний ефір: {0} ({1}%) — наступний чистий кристал буде насичено</TM_EA_CrystInspectReady>
+  <TM_EA_CrystInspectLow>Стихійний ефір: {0} ({1}%) — нижче порогу 25%</TM_EA_CrystInspectLow>
+  <TM_EA_CrystInspectPureOnly>Стихійний ефір: {0} ({1}%) — режим «лише чиста»</TM_EA_CrystInspectPureOnly>
+  <TM_EA_LightningRod_Inspect>Поглинуто ударів: {0} (радіус притягання: {1} кл.)</TM_EA_LightningRod_Inspect>
+  <TM_EA_OverlayTooltip>Перемкнути накладення стихійного ефіру (Піро / Кріо / Гроза / Вітер).</TM_EA_OverlayTooltip>
+  <TM_EA_CastFrost>Крижаний уламок ({0})</TM_EA_CastFrost>
+  <TM_EA_CastFrostDesc>Запускає Крижаний уламок, що завдає шкоди обмороженням, охолоджує сусідніх пішаків і створює Кріо-ефір.</TM_EA_CastFrostDesc>
+  <TM_EA_CastGale>Порив вітру ({0})</TM_EA_CastGale>
+  <TM_EA_CastGaleDesc>Вивільняє порив вітру, що відкидає пішаків назад, гасить пожежі та залишає Вітровий ефір для розсіювання міазм.</TM_EA_CastGaleDesc>
+  <TM_EA_UsesLeft>Залишилося зарядів: {0} / {1}</TM_EA_UsesLeft>
+  <TM_EA_Set_Enabled>Увімкнути симуляцію стихійного ефіру</TM_EA_Set_Enabled>
+  <TM_EA_Set_ShowInImp>Показувати стихійний ефір у вкладці «Домішки» Aether Flow</TM_EA_Set_ShowInImp>
+  <TM_EA_Set_Infuse>Насичувати оригінальний кристалізатор ефіру (чисті партії)</TM_EA_Set_Infuse>
+  <TM_EA_Set_Exposure>Застосовувати стани стихійного впливу до пішаків</TM_EA_Set_Exposure>
+  <TM_EA_Set_Spoilage>Кріо-ефір сповільнює псування свіжої їжі</TM_EA_Set_Spoilage>
+  <TM_EA_Set_HotTemp>Поріг температури приміщення для Піро: {0}C</TM_EA_Set_HotTemp>
+  <TM_EA_Set_ColdTemp>Поріг температури приміщення для Кріо: {0}C</TM_EA_Set_ColdTemp>
+  <TM_EA_Set_Wind>Поріг сильного вітру для Вітру: {0}</TM_EA_Set_Wind>
+  <TM_EA_Set_EmitMult>Множник швидкості випромінювання: x{0}</TM_EA_Set_EmitMult>
+  <TM_EA_Set_Opacity>Непрозорість накладення: {0}%</TM_EA_Set_Opacity>
+  <TM_EA_Set_Reset>Скинути до стандартних</TM_EA_Set_Reset>
+</LanguageData>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Fire>炎</TM_EA_Fire>
+  <TM_EA_Frost>氷</TM_EA_Frost>
+  <TM_EA_Lightning>雷</TM_EA_Lightning>
+  <TM_EA_Gale>風</TM_EA_Gale>
+  <TM_EA_None>なし</TM_EA_None>
+  <TM_EA_CrystInfuseOn>元素付与: 自動</TM_EA_CrystInfuseOn>
+  <TM_EA_CrystPureOnly>元素付与: 純粋のみ</TM_EA_CrystPureOnly>
+  <TM_EA_CrystInfuseDesc>「自動」有効時、強い元素エーテルの溜まり（25%以上）の中で完了した純粋マナの生成分は、純粋マナ結晶の代わりに炎・氷・雷・風の各結晶へと変質します。</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInspectReady>元素エーテル: {0}（{1}%）— 次の純粋結晶に変質付与</TM_EA_CrystInspectReady>
+  <TM_EA_CrystInspectLow>元素エーテル: {0}（{1}%）— 25%のしきい値未満</TM_EA_CrystInspectLow>
+  <TM_EA_CrystInspectPureOnly>元素エーテル: {0}（{1}%）— 純粋のみモード</TM_EA_CrystInspectPureOnly>
+  <TM_EA_LightningRod_Inspect>吸収した落雷: {0}（誘雷半径: {1} セル）</TM_EA_LightningRod_Inspect>
+  <TM_EA_OverlayTooltip>元素エーテルのオーバーレイを切替（炎 / 氷 / 雷 / 風）。</TM_EA_OverlayTooltip>
+  <TM_EA_CastFrost>氷片（{0}）</TM_EA_CastFrost>
+  <TM_EA_CastFrostDesc>氷片を放ち、凍傷ダメージを与えて周囲のポーンを冷やし、氷エーテルを生成します。</TM_EA_CastFrostDesc>
+  <TM_EA_CastGale>突風（{0}）</TM_EA_CastGale>
+  <TM_EA_CastGaleDesc>突風を放ってポーンを押し戻し、火災を鎮火し、瘴気を晴らす風エーテルを残します。</TM_EA_CastGaleDesc>
+  <TM_EA_UsesLeft>残りチャージ: {0} / {1}</TM_EA_UsesLeft>
+  <TM_EA_Set_Enabled>元素エーテルのシミュレーションを有効化</TM_EA_Set_Enabled>
+  <TM_EA_Set_ShowInImp>エーテル気流の「不純物・瘴気」タブに元素エーテルを表示</TM_EA_Set_ShowInImp>
+  <TM_EA_Set_Infuse>既存のエーテル結晶化装置にも変質付与を適用（純粋生成分）</TM_EA_Set_Infuse>
+  <TM_EA_Set_Exposure>ポーンへの元素曝露ステータス（Hediff）を適用</TM_EA_Set_Exposure>
+  <TM_EA_Set_Spoilage>氷エーテルで生鮮食品の腐敗を遅らせる</TM_EA_Set_Spoilage>
+  <TM_EA_Set_HotTemp>炎エーテル発生の室温しきい値: {0}C</TM_EA_Set_HotTemp>
+  <TM_EA_Set_ColdTemp>氷エーテル発生の室温しきい値: {0}C</TM_EA_Set_ColdTemp>
+  <TM_EA_Set_Wind>風エーテル発生の強風しきい値: {0}</TM_EA_Set_Wind>
+  <TM_EA_Set_EmitMult>放出率倍率: x{0}</TM_EA_Set_EmitMult>
+  <TM_EA_Set_Opacity>オーバーレイ不透明度: {0}%</TM_EA_Set_Opacity>
+  <TM_EA_Set_Reset>初期値にリセット</TM_EA_Set_Reset>
+</LanguageData>

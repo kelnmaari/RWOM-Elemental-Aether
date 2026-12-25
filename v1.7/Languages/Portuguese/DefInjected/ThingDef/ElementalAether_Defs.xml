@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Crystal_Fire.label>cristal piro de éter</TM_EA_Crystal_Fire.label>
+  <TM_EA_Crystal_Fire.description>Mana puro condensado em Éter ígneo (de fogo ou divisões a 45°C+). Usado em receitas alternativas de varinhas de fogo, cajados e pergaminhos de bola de fogo.</TM_EA_Crystal_Fire.description>
+  <TM_EA_Crystal_Frost.label>cristal crio de éter</TM_EA_Crystal_Frost.label>
+  <TM_EA_Crystal_Frost.description>Mana puro condensado em Éter frio (divisões a −10°C ou menos, ou forte queda de neve). Usado em varinhas de gelo, Winter's Reign e pergaminhos/cajados de estilhaço de geada.</TM_EA_Crystal_Frost.description>
+  <TM_EA_Crystal_Lightning.label>cristal de tempestade de éter</TM_EA_Crystal_Lightning.label>
+  <TM_EA_Crystal_Lightning.description>Mana puro condensado após descargas de relâmpagos ou perto de um para-raios arcano. Usado em varinhas de tempestade, pergaminhos e cajados de relâmpago.</TM_EA_Crystal_Lightning.description>
+  <TM_EA_Crystal_Gale.label>cristal de vendaval de éter</TM_EA_Crystal_Gale.label>
+  <TM_EA_Crystal_Gale.description>Mana puro condensado com vento forte. Usado para fabricar pergaminhos e cajados de rajada de vendaval.</TM_EA_Crystal_Gale.description>
+  <TM_EA_LightningRod.label>para-raios arcano</TM_EA_LightningRod.label>
+  <TM_EA_LightningRod.description>Espigão de cobre e aço ligado à terra que atrai relâmpagos durante trovoadas (65% de hipótese num raio de 22 células) e acumula uma nuvem de Éter de Tempestade. Coloca-o junto a um cristalizador de Éter.</TM_EA_LightningRod.description>
+  <TM_EA_CastScroll_Frost.label>pergaminho de estilhaço de geada</TM_EA_CastScroll_Frost.label>
+  <TM_EA_CastScroll_Frost.description>Pergaminho de uso único baseado em Éter Crio. Lança um estilhaço de geada (16 de dano de queimadura pelo frio, arrefecimento e nuvem de Éter Crio). Não requer mana nem estudo.</TM_EA_CastScroll_Frost.description>
+  <TM_EA_SpellStaff_Frost.label>cajado carregado de estilhaço de geada</TM_EA_SpellStaff_Frost.label>
+  <TM_EA_SpellStaff_Frost.description>Cajado com 10 cargas de estilhaço de geada. Não requer mana nem estudo.</TM_EA_SpellStaff_Frost.description>
+  <TM_EA_CastScroll_Gale.label>pergaminho de rajada de vendaval</TM_EA_CastScroll_Gale.label>
+  <TM_EA_CastScroll_Gale.description>Pergaminho de uso único baseado em Éter de Vendaval. Empurra inimigos para trás, apaga incêndios e dissipa miasma. Não requer mana nem estudo.</TM_EA_CastScroll_Gale.description>
+  <TM_EA_SpellStaff_Gale.label>cajado carregado de rajada de vendaval</TM_EA_SpellStaff_Gale.label>
+  <TM_EA_SpellStaff_Gale.description>Cajado com 10 cargas de rajada de vendaval. Não requer mana nem estudo.</TM_EA_SpellStaff_Gale.description>
+</LanguageData>

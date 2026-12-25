@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_FireAetherHD.label>piro eter</TM_EA_FireAetherHD.label>
+  <TM_EA_FireAetherHD.description>Ateşli Eter bedeni ısıtır ve savaşı keskinleştirir, ancak aşırı doygunlukta yakar.</TM_EA_FireAetherHD.description>
+  <TM_EA_FireAetherHD.stages.0.label>sıcak hararet</TM_EA_FireAetherHD.stages.0.label>
+  <TM_EA_FireAetherHD.stages.1.label>yakıcı doygunluk</TM_EA_FireAetherHD.stages.1.label>
+  <TM_EA_FrostAetherHD.label>kriyo eter</TM_EA_FrostAetherHD.label>
+  <TM_EA_FrostAetherHD.description>Soğuk Eter sıcaktan korur ve yiyecek bozulmasını yavaşlatır, ancak aşırı doygunlukta dondurur.</TM_EA_FrostAetherHD.description>
+  <TM_EA_FrostAetherHD.stages.0.label>serin ayaz</TM_EA_FrostAetherHD.stages.0.label>
+  <TM_EA_FrostAetherHD.stages.1.label>buzlu doygunluk</TM_EA_FrostAetherHD.stages.1.label>
+  <TM_EA_LightningAetherHD.label>fırtına eteri</TM_EA_LightningAetherHD.label>
+  <TM_EA_LightningAetherHD.description>Statik yük hareket ve çalışmayı hızlandırır, ancak aşırı doygunlukta odaklanmayı bozar.</TM_EA_LightningAetherHD.description>
+  <TM_EA_LightningAetherHD.stages.0.label>statik yük</TM_EA_LightningAetherHD.stages.0.label>
+  <TM_EA_LightningAetherHD.stages.1.label>ark aşırı yükü</TM_EA_LightningAetherHD.stages.1.label>
+  <TM_EA_GaleAetherHD.label>rüzgâr eteri</TM_EA_GaleAetherHD.label>
+  <TM_EA_GaleAetherHD.description>Elverişli Eter akımı koşuyu hızlandırır ve buharları dağıtır; zirvede nişan almayı hafifçe zorlaştırır.</TM_EA_GaleAetherHD.description>
+  <TM_EA_GaleAetherHD.stages.0.label>uygun rüzgâr</TM_EA_GaleAetherHD.stages.0.label>
+  <TM_EA_GaleAetherHD.stages.1.label>bora rüzgârı</TM_EA_GaleAetherHD.stages.1.label>
+</LanguageData>

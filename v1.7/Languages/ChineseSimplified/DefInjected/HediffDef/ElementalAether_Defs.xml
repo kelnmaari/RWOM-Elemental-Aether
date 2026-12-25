@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_FireAetherHD.label>烈焰以太</TM_EA_FireAetherHD.label>
+  <TM_EA_FireAetherHD.description>炽热的以太温暖躯体并激发战意，但过度饱和时会灼伤身体。</TM_EA_FireAetherHD.description>
+  <TM_EA_FireAetherHD.stages.0.label>温热余晖</TM_EA_FireAetherHD.stages.0.label>
+  <TM_EA_FireAetherHD.stages.1.label>灼热过饱和</TM_EA_FireAetherHD.stages.1.label>
+  <TM_EA_FrostAetherHD.label>冰霜以太</TM_EA_FrostAetherHD.label>
+  <TM_EA_FrostAetherHD.description>寒冷的以太可抵御酷暑并延缓食物腐败，但过度饱和时会僵直行动。</TM_EA_FrostAetherHD.description>
+  <TM_EA_FrostAetherHD.stages.0.label>清冽寒意</TM_EA_FrostAetherHD.stages.0.label>
+  <TM_EA_FrostAetherHD.stages.1.label>冰封过饱和</TM_EA_FrostAetherHD.stages.1.label>
+  <TM_EA_LightningAetherHD.label>雷霆以太</TM_EA_LightningAetherHD.label>
+  <TM_EA_LightningAetherHD.description>静电荷可加快移动与工作速度，但过度饱和时会干扰专注力。</TM_EA_LightningAetherHD.description>
+  <TM_EA_LightningAetherHD.stages.0.label>静电充盈</TM_EA_LightningAetherHD.stages.0.label>
+  <TM_EA_LightningAetherHD.stages.1.label>电弧过载</TM_EA_LightningAetherHD.stages.1.label>
+  <TM_EA_GaleAetherHD.label>疾风以太</TM_EA_GaleAetherHD.label>
+  <TM_EA_GaleAetherHD.description>顺风以太气流加速奔跑并驱散烟瘴，在峰值时略微影响瞄准。</TM_EA_GaleAetherHD.description>
+  <TM_EA_GaleAetherHD.stages.0.label>顺风拂面</TM_EA_GaleAetherHD.stages.0.label>
+  <TM_EA_GaleAetherHD.stages.1.label>狂风骤起</TM_EA_GaleAetherHD.stages.1.label>
+</LanguageData>

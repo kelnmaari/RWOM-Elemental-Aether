@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Crystal_Fire.label>cristal piro de éter</TM_EA_Crystal_Fire.label>
+  <TM_EA_Crystal_Fire.description>Maná puro condensado en éter ígneo (por fuego o salas a 45°C o más). Se utiliza en recetas alternativas de varitas y bastones de fuego, y pergaminos de bola de fuego.</TM_EA_Crystal_Fire.description>
+  <TM_EA_Crystal_Frost.label>cristal crio de éter</TM_EA_Crystal_Frost.label>
+  <TM_EA_Crystal_Frost.description>Maná puro condensado en éter frío (salas a −10°C o menos, o nevadas intensas). Se utiliza para varitas de hielo, Winter's Reign y pergaminos/bastones de fragmento de escarcha.</TM_EA_Crystal_Frost.description>
+  <TM_EA_Crystal_Lightning.label>cristal de tormenta de éter</TM_EA_Crystal_Lightning.label>
+  <TM_EA_Crystal_Lightning.description>Maná puro condensado tras impactos de rayos o cerca de un pararrayos. Se utiliza para varitas, pergaminos y bastones de rayo.</TM_EA_Crystal_Lightning.description>
+  <TM_EA_Crystal_Gale.label>cristal de vendaval de éter</TM_EA_Crystal_Gale.label>
+  <TM_EA_Crystal_Gale.description>Maná puro condensado en vientos fuertes. Se utiliza para fabricar pergaminos y bastones de ráfaga de vendaval.</TM_EA_Crystal_Gale.description>
+  <TM_EA_LightningRod.label>pararrayos arcano</TM_EA_LightningRod.label>
+  <TM_EA_LightningRod.description>Aguja de cobre y acero conectada a tierra que atrae rayos durante las tormentas (65% de probabilidad en un radio de 22 casillas) y acumula una nube de éter de tormenta. Colócalo cerca de un cristalizador de éter.</TM_EA_LightningRod.description>
+  <TM_EA_CastScroll_Frost.label>pergamino de fragmento de escarcha</TM_EA_CastScroll_Frost.label>
+  <TM_EA_CastScroll_Frost.description>Pergamino desechable imbuido en éter crio. Lanza un fragmento de escarcha (16 de daño por congelación, enfriamiento y una nube de éter crio). No requiere maná ni aprendizaje.</TM_EA_CastScroll_Frost.description>
+  <TM_EA_SpellStaff_Frost.label>bastón cargado de fragmento de escarcha</TM_EA_SpellStaff_Frost.label>
+  <TM_EA_SpellStaff_Frost.description>Bastón con 10 cargas de fragmento de escarcha. No requiere maná ni aprendizaje.</TM_EA_SpellStaff_Frost.description>
+  <TM_EA_CastScroll_Gale.label>pergamino de ráfaga de vendaval</TM_EA_CastScroll_Gale.label>
+  <TM_EA_CastScroll_Gale.description>Pergamino desechable imbuido en éter de vendaval. Empuja a los enemigos, apaga fuegos y dispersa el miasma. No requiere maná ni aprendizaje.</TM_EA_CastScroll_Gale.description>
+  <TM_EA_SpellStaff_Gale.label>bastón cargado de ráfaga de vendaval</TM_EA_SpellStaff_Gale.label>
+  <TM_EA_SpellStaff_Gale.description>Bastón con 10 cargas de ráfaga de vendaval. No requiere maná ni aprendizaje.</TM_EA_SpellStaff_Gale.description>
+</LanguageData>

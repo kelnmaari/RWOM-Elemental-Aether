@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Fire>Piro</TM_EA_Fire>
+  <TM_EA_Frost>Kriyo</TM_EA_Frost>
+  <TM_EA_Lightning>Fırtına</TM_EA_Lightning>
+  <TM_EA_Gale>Rüzgâr</TM_EA_Gale>
+  <TM_EA_None>Yok</TM_EA_None>
+  <TM_EA_CrystInfuseOn>Elementel: Otomatik</TM_EA_CrystInfuseOn>
+  <TM_EA_CrystPureOnly>Elementel: Yalnızca saf</TM_EA_CrystPureOnly>
+  <TM_EA_CrystInfuseDesc>Otomatik etkinken, güçlü bir elementel Eter cebinin (%25+) içinde tamamlanan Saf Mana partileri bir Saf Mana Kristali yerine Piro, Kriyo, Fırtına veya Rüzgâr Kristaline dönüşür.</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInspectReady>Elementel Eter: {0} (%{1}) — sonraki saf kristal aşılanacak</TM_EA_CrystInspectReady>
+  <TM_EA_CrystInspectLow>Elementel Eter: {0} (%{1}) — %25 eşiğinin altında</TM_EA_CrystInspectLow>
+  <TM_EA_CrystInspectPureOnly>Elementel Eter: {0} (%{1}) — yalnızca saf modu</TM_EA_CrystInspectPureOnly>
+  <TM_EA_LightningRod_Inspect>Emilen yıldırım: {0} (çekim yarıçapı: {1} kare)</TM_EA_LightningRod_Inspect>
+  <TM_EA_OverlayTooltip>Elementel Eter katmanını aç/kapat (Piro / Kriyo / Fırtına / Rüzgâr).</TM_EA_OverlayTooltip>
+  <TM_EA_CastFrost>Buz Parçası ({0})</TM_EA_CastFrost>
+  <TM_EA_CastFrostDesc>Donma hasarı veren, yakındaki piyonları üşüten ve Kriyo Eter oluşturan bir Buz Parçası fırlat.</TM_EA_CastFrostDesc>
+  <TM_EA_CastGale>Rüzgâr Patlaması ({0})</TM_EA_CastGale>
+  <TM_EA_CastGaleDesc>Piyonları geri iten, yangınları söndüren ve miazmayı temizlemek için Rüzgâr Eter bırakan bir rüzgâr patlaması sal.</TM_EA_CastGaleDesc>
+  <TM_EA_UsesLeft>Kalan şarj: {0} / {1}</TM_EA_UsesLeft>
+  <TM_EA_Set_Enabled>Elementel Eter simülasyonunu etkinleştir</TM_EA_Set_Enabled>
+  <TM_EA_Set_ShowInImp>Eter Akışı "Safsızlıklar" sekmesinde Elementel Eteri göster</TM_EA_Set_ShowInImp>
+  <TM_EA_Set_Infuse>Özgün Eter Kristalleştiriciyi aşıla (Saf partiler)</TM_EA_Set_Infuse>
+  <TM_EA_Set_Exposure>Piyonlara elementel maruziyet etkilerini uygula</TM_EA_Set_Exposure>
+  <TM_EA_Set_Spoilage>Kriyo Eter taze yiyecek bozulmasını yavaşlatır</TM_EA_Set_Spoilage>
+  <TM_EA_Set_HotTemp>Piro oda sıcaklığı eşiği: {0}C</TM_EA_Set_HotTemp>
+  <TM_EA_Set_ColdTemp>Kriyo oda sıcaklığı eşiği: {0}C</TM_EA_Set_ColdTemp>
+  <TM_EA_Set_Wind>Rüzgâr güçlü rüzgâr eşiği: {0}</TM_EA_Set_Wind>
+  <TM_EA_Set_EmitMult>Yayılım hızı çarpanı: x{0}</TM_EA_Set_EmitMult>
+  <TM_EA_Set_Opacity>Katman saydamlığı: %{0}</TM_EA_Set_Opacity>
+  <TM_EA_Set_Reset>Varsayılanlara sıfırla</TM_EA_Set_Reset>
+</LanguageData>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_MakeScroll_Frost.label>pergamino de fragmento de escarcha</TM_EA_MakeScroll_Frost.label>
+  <TM_EA_MakeScroll_Frost.jobString>creando pergamino de fragmento de escarcha.</TM_EA_MakeScroll_Frost.jobString>
+  <TM_EA_MakeStaff_Frost.label>bastón de fragmento de escarcha</TM_EA_MakeStaff_Frost.label>
+  <TM_EA_MakeStaff_Frost.jobString>creando bastón de fragmento de escarcha.</TM_EA_MakeStaff_Frost.jobString>
+  <TM_EA_MakeScroll_Gale.label>pergamino de ráfaga de vendaval</TM_EA_MakeScroll_Gale.label>
+  <TM_EA_MakeScroll_Gale.jobString>creando pergamino de ráfaga de vendaval.</TM_EA_MakeScroll_Gale.jobString>
+  <TM_EA_MakeStaff_Gale.label>bastón de ráfaga de vendaval</TM_EA_MakeStaff_Gale.label>
+  <TM_EA_MakeStaff_Gale.jobString>creando bastón de ráfaga de vendaval.</TM_EA_MakeStaff_Gale.jobString>
+  <TM_EA_AltFireWand.label>varita de fuego (cristal piro)</TM_EA_AltFireWand.label>
+  <TM_EA_AltIceWand.label>varita de hielo (cristal crio)</TM_EA_AltIceWand.label>
+  <TM_EA_AltLightningWand.label>varita de rayo (cristal de tormenta)</TM_EA_AltLightningWand.label>
+  <TM_EA_AltBlazingStaff.label>bastón de poder abrasador (cristales piro)</TM_EA_AltBlazingStaff.label>
+  <TM_EA_AltWinterStaff.label>Winter's Reign (cristales crio)</TM_EA_AltWinterStaff.label>
+  <TM_EA_AltFireballScroll.label>pergamino de bola de fuego (cristal piro)</TM_EA_AltFireballScroll.label>
+  <TM_EA_AltFireballStaff.label>bastón de bola de fuego (cristales piro)</TM_EA_AltFireballStaff.label>
+  <TM_EA_AltLightningScroll.label>pergamino de rayo (cristal de tormenta)</TM_EA_AltLightningScroll.label>
+  <TM_EA_AltLightningStaff.label>bastón de rayo (cristales de tormenta)</TM_EA_AltLightningStaff.label>
+</LanguageData>

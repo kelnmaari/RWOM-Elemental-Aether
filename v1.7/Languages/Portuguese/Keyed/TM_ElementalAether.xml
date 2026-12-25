@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Fire>Piro</TM_EA_Fire>
+  <TM_EA_Frost>Crio</TM_EA_Frost>
+  <TM_EA_Lightning>Tempestade</TM_EA_Lightning>
+  <TM_EA_Gale>Vendaval</TM_EA_Gale>
+  <TM_EA_None>Nenhum</TM_EA_None>
+  <TM_EA_CrystInfuseOn>Elemental: Auto</TM_EA_CrystInfuseOn>
+  <TM_EA_CrystPureOnly>Elemental: Apenas puro</TM_EA_CrystPureOnly>
+  <TM_EA_CrystInfuseDesc>Quando Automático está ativado, os lotes de Mana Puro concluídos numa forte bolsa de Éter elemental (25%+) são infundidos num Cristal Piro, Crio, de Tempestade ou de Vendaval em vez de um Cristal de Mana Puro.</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInspectReady>Éter elemental: {0} ({1}%) — o próximo cristal puro será infundido</TM_EA_CrystInspectReady>
+  <TM_EA_CrystInspectLow>Éter elemental: {0} ({1}%) — abaixo do limiar de 25%</TM_EA_CrystInspectLow>
+  <TM_EA_CrystInspectPureOnly>Éter elemental: {0} ({1}%) — modo Apenas puro</TM_EA_CrystInspectPureOnly>
+  <TM_EA_LightningRod_Inspect>Descargas absorvidas: {0} (raio de atração: {1} células)</TM_EA_LightningRod_Inspect>
+  <TM_EA_OverlayTooltip>Alternar sobreposição de Éter Elemental (Piro / Crio / Tempestade / Vendaval).</TM_EA_OverlayTooltip>
+  <TM_EA_CastFrost>Estilhaço de Geada ({0})</TM_EA_CastFrost>
+  <TM_EA_CastFrostDesc>Lança um Estilhaço de Geada que causa dano de queimadura pelo frio, arrefece peões próximos e cria Éter Crio.</TM_EA_CastFrostDesc>
+  <TM_EA_CastGale>Rajada de Vendaval ({0})</TM_EA_CastGale>
+  <TM_EA_CastGaleDesc>Liberta uma rajada de vento que empurra peões para trás, extingue incêndios e deixa Éter de Vendaval para dissipar miasma.</TM_EA_CastGaleDesc>
+  <TM_EA_UsesLeft>Cargas restantes: {0} / {1}</TM_EA_UsesLeft>
+  <TM_EA_Set_Enabled>Ativar simulação de Éter Elemental</TM_EA_Set_Enabled>
+  <TM_EA_Set_ShowInImp>Mostrar Éter Elemental no separador «Impurezas» do Fluxo de Éter</TM_EA_Set_ShowInImp>
+  <TM_EA_Set_Infuse>Infundir o Cristalizador de Éter original (lotes puros)</TM_EA_Set_Infuse>
+  <TM_EA_Set_Exposure>Aplicar estados de exposição elemental aos peões</TM_EA_Set_Exposure>
+  <TM_EA_Set_Spoilage>O Éter Crio abranda a deterioração de alimentos frescos</TM_EA_Set_Spoilage>
+  <TM_EA_Set_HotTemp>Limiar de temperatura da divisão Piro: {0}C</TM_EA_Set_HotTemp>
+  <TM_EA_Set_ColdTemp>Limiar de temperatura da divisão Crio: {0}C</TM_EA_Set_ColdTemp>
+  <TM_EA_Set_Wind>Limiar de vento forte de Vendaval: {0}</TM_EA_Set_Wind>
+  <TM_EA_Set_EmitMult>Multiplicador da taxa de emissão: x{0}</TM_EA_Set_EmitMult>
+  <TM_EA_Set_Opacity>Opacidade da sobreposição: {0}%</TM_EA_Set_Opacity>
+  <TM_EA_Set_Reset>Repor predefinições</TM_EA_Set_Reset>
+</LanguageData>

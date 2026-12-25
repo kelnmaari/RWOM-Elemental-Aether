@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_MakeScroll_Frost.label>制作冰霜碎片卷轴</TM_EA_MakeScroll_Frost.label>
+  <TM_EA_MakeScroll_Frost.jobString>正在制作冰霜碎片卷轴。</TM_EA_MakeScroll_Frost.jobString>
+  <TM_EA_MakeStaff_Frost.label>制作冰霜碎片法杖</TM_EA_MakeStaff_Frost.label>
+  <TM_EA_MakeStaff_Frost.jobString>正在制作冰霜碎片法杖。</TM_EA_MakeStaff_Frost.jobString>
+  <TM_EA_MakeScroll_Gale.label>制作疾风冲击卷轴</TM_EA_MakeScroll_Gale.label>
+  <TM_EA_MakeScroll_Gale.jobString>正在制作疾风冲击卷轴。</TM_EA_MakeScroll_Gale.jobString>
+  <TM_EA_MakeStaff_Gale.label>制作疾风冲击法杖</TM_EA_MakeStaff_Gale.label>
+  <TM_EA_MakeStaff_Gale.jobString>正在制作疾风冲击法杖。</TM_EA_MakeStaff_Gale.jobString>
+  <TM_EA_AltFireWand.label>火焰魔杖（烈焰水晶）</TM_EA_AltFireWand.label>
+  <TM_EA_AltIceWand.label>寒冰魔杖（冰霜水晶）</TM_EA_AltIceWand.label>
+  <TM_EA_AltLightningWand.label>闪电魔杖（雷霆水晶）</TM_EA_AltLightningWand.label>
+  <TM_EA_AltBlazingStaff.label>烈焰权杖（烈焰水晶）</TM_EA_AltBlazingStaff.label>
+  <TM_EA_AltWinterStaff.label>凛冬之治（冰霜水晶）</TM_EA_AltWinterStaff.label>
+  <TM_EA_AltFireballScroll.label>火球术卷轴（烈焰水晶）</TM_EA_AltFireballScroll.label>
+  <TM_EA_AltFireballStaff.label>火球术法杖（烈焰水晶）</TM_EA_AltFireballStaff.label>
+  <TM_EA_AltLightningScroll.label>闪电术卷轴（雷霆水晶）</TM_EA_AltLightningScroll.label>
+  <TM_EA_AltLightningStaff.label>闪电术法杖（雷霆水晶）</TM_EA_AltLightningStaff.label>
+</LanguageData>

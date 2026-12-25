@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Crystal_Fire.label>піро-кристал ефіру</TM_EA_Crystal_Fire.label>
+  <TM_EA_Crystal_Fire.description>Чиста мана, сконденсована у вогняному ефірі (від вогню або приміщень 45°C+). Використовується в альтернативних рецептах вогняних жезлів, посохів і сувоїв вогняної кулі.</TM_EA_Crystal_Fire.description>
+  <TM_EA_Crystal_Frost.label>кріо-кристал ефіру</TM_EA_Crystal_Frost.label>
+  <TM_EA_Crystal_Frost.description>Чиста мана, сконденсована в холодному ефірі (приміщення −10°C і нижче або сильний снігопад). Використовується для крижаних жезлів, Winter's Reign та сувоїв/посохів крижаного уламка.</TM_EA_Crystal_Frost.description>
+  <TM_EA_Crystal_Lightning.label>грозовий кристал ефіру</TM_EA_Crystal_Lightning.label>
+  <TM_EA_Crystal_Lightning.description>Чиста мана, сконденсована після ударів блискавок або поруч із блискавковідводом. Використовується для грозових жезлів, сувоїв і посохів блискавки.</TM_EA_Crystal_Lightning.description>
+  <TM_EA_Crystal_Gale.label>вітровий кристал ефіру</TM_EA_Crystal_Gale.label>
+  <TM_EA_Crystal_Gale.description>Чиста мана, сконденсована на сильному вітрі. Використовується для створення сувоїв і посохів пориву вітру.</TM_EA_Crystal_Gale.description>
+  <TM_EA_LightningRod.label>арканний блискавковідвід</TM_EA_LightningRod.label>
+  <TM_EA_LightningRod.description>Заземлений мідно-сталевий шпиль, що притягує блискавки в грозу (65% шанс у радіусі 22 клітинок) і накопичує хмару грозового ефіру. Ставте поруч із кристалізатором ефіру.</TM_EA_LightningRod.description>
+  <TM_EA_CastScroll_Frost.label>сувій крижаного уламка</TM_EA_CastScroll_Frost.label>
+  <TM_EA_CastScroll_Frost.description>Одноразовий сувій на кріо-ефірі. Запускає крижаний уламок (16 шкоди обмороженням, охолодження та хмара кріо-ефіру). Не потребує мани чи вивчення.</TM_EA_CastScroll_Frost.description>
+  <TM_EA_SpellStaff_Frost.label>заряджений посох крижаного уламка</TM_EA_SpellStaff_Frost.label>
+  <TM_EA_SpellStaff_Frost.description>Посох на 10 зарядів крижаного уламка. Не потребує мани чи вивчення.</TM_EA_SpellStaff_Frost.description>
+  <TM_EA_CastScroll_Gale.label>сувій пориву вітру</TM_EA_CastScroll_Gale.label>
+  <TM_EA_CastScroll_Gale.description>Одноразовий сувій на вітровому ефірі. Відкидає ворогів, гасить пожежі та розсіює міазми. Не потребує мани чи вивчення.</TM_EA_CastScroll_Gale.description>
+  <TM_EA_SpellStaff_Gale.label>заряджений посох пориву вітру</TM_EA_SpellStaff_Gale.label>
+  <TM_EA_SpellStaff_Gale.description>Посох на 10 зарядів пориву вітру. Не потребує мани чи вивчення.</TM_EA_SpellStaff_Gale.description>
+</LanguageData>

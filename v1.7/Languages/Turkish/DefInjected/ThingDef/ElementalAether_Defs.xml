@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Crystal_Fire.label>piro eter kristali</TM_EA_Crystal_Fire.label>
+  <TM_EA_Crystal_Fire.description>Ateşli Eterde (yangından veya 45°C+ odalardan) yoğunlaşmış Saf Mana. Ateş değnekleri, asaları ve ateş topu parşömenlerinin alternatif tariflerinde kullanılır.</TM_EA_Crystal_Fire.description>
+  <TM_EA_Crystal_Frost.label>kriyo eter kristali</TM_EA_Crystal_Frost.label>
+  <TM_EA_Crystal_Frost.description>Soğuk Eterde (−10°C ve altı odalar veya yoğun kar yağışı) yoğunlaşmış Saf Mana. Buz değnekleri, Winter's Reign ve buz parçası parşömen/asaları için kullanılır.</TM_EA_Crystal_Frost.description>
+  <TM_EA_Crystal_Lightning.label>fırtına eteri kristali</TM_EA_Crystal_Lightning.label>
+  <TM_EA_Crystal_Lightning.description>Yıldırım düşmelerinden sonra veya bir paratoner yakınında yoğunlaşmış Saf Mana. Yıldırım değnekleri, parşömenleri ve asaları için kullanılır.</TM_EA_Crystal_Lightning.description>
+  <TM_EA_Crystal_Gale.label>rüzgâr eteri kristali</TM_EA_Crystal_Gale.label>
+  <TM_EA_Crystal_Gale.description>Güçlü rüzgârda yoğunlaşmış Saf Mana. Rüzgâr patlaması parşömen ve asalarının üretiminde kullanılır.</TM_EA_Crystal_Gale.description>
+  <TM_EA_LightningRod.label>arkana paratoneri</TM_EA_LightningRod.label>
+  <TM_EA_LightningRod.description>Fırtınada yıldırımları çeken (22 kare yarıçapında %65 şans) ve Fırtına Eteri bulutu biriktiren topraklanmış bakır-çelik kule. Eter kristalleştiricisinin yanına yerleştirin.</TM_EA_LightningRod.description>
+  <TM_EA_CastScroll_Frost.label>buz parçası parşömeni</TM_EA_CastScroll_Frost.label>
+  <TM_EA_CastScroll_Frost.description>Kriyo Eter tabanlı tek kullanımlık parşömen. Bir buz parçası fırlatır (16 donma hasarı, üşütme ve Kriyo Eter bulutu). Mana veya öğrenme gerektirmez.</TM_EA_CastScroll_Frost.description>
+  <TM_EA_SpellStaff_Frost.label>şarjlı buz parçası asası</TM_EA_SpellStaff_Frost.label>
+  <TM_EA_SpellStaff_Frost.description>10 buz parçası şarjına sahip asa. Mana veya öğrenme gerektirmez.</TM_EA_SpellStaff_Frost.description>
+  <TM_EA_CastScroll_Gale.label>rüzgâr patlaması parşömeni</TM_EA_CastScroll_Gale.label>
+  <TM_EA_CastScroll_Gale.description>Rüzgâr Eteri tabanlı tek kullanımlık parşömen. Düşmanları geri iter, yangınları söndürür ve miazmayı dağıtır. Mana veya öğrenme gerektirmez.</TM_EA_CastScroll_Gale.description>
+  <TM_EA_SpellStaff_Gale.label>şarjlı rüzgâr patlaması asası</TM_EA_SpellStaff_Gale.label>
+  <TM_EA_SpellStaff_Gale.description>10 rüzgâr patlaması şarjına sahip asa. Mana veya öğrenme gerektirmez.</TM_EA_SpellStaff_Gale.description>
+</LanguageData>

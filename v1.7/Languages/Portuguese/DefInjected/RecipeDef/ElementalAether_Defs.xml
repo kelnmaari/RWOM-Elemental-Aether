@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_MakeScroll_Frost.label>pergaminho de estilhaço de geada</TM_EA_MakeScroll_Frost.label>
+  <TM_EA_MakeScroll_Frost.jobString>a criar pergaminho de estilhaço de geada.</TM_EA_MakeScroll_Frost.jobString>
+  <TM_EA_MakeStaff_Frost.label>cajado de estilhaço de geada</TM_EA_MakeStaff_Frost.label>
+  <TM_EA_MakeStaff_Frost.jobString>a criar cajado de estilhaço de geada.</TM_EA_MakeStaff_Frost.jobString>
+  <TM_EA_MakeScroll_Gale.label>pergaminho de rajada de vendaval</TM_EA_MakeScroll_Gale.label>
+  <TM_EA_MakeScroll_Gale.jobString>a criar pergaminho de rajada de vendaval.</TM_EA_MakeScroll_Gale.jobString>
+  <TM_EA_MakeStaff_Gale.label>cajado de rajada de vendaval</TM_EA_MakeStaff_Gale.label>
+  <TM_EA_MakeStaff_Gale.jobString>a criar cajado de rajada de vendaval.</TM_EA_MakeStaff_Gale.jobString>
+  <TM_EA_AltFireWand.label>varinha de fogo (cristal piro)</TM_EA_AltFireWand.label>
+  <TM_EA_AltIceWand.label>varinha de gelo (cristal crio)</TM_EA_AltIceWand.label>
+  <TM_EA_AltLightningWand.label>varinha de relâmpago (cristal de tempestade)</TM_EA_AltLightningWand.label>
+  <TM_EA_AltBlazingStaff.label>cajado de poder flamejante (cristais piro)</TM_EA_AltBlazingStaff.label>
+  <TM_EA_AltWinterStaff.label>Winter's Reign (cristais crio)</TM_EA_AltWinterStaff.label>
+  <TM_EA_AltFireballScroll.label>pergaminho de bola de fogo (cristal piro)</TM_EA_AltFireballScroll.label>
+  <TM_EA_AltFireballStaff.label>cajado de bola de fogo (cristais piro)</TM_EA_AltFireballStaff.label>
+  <TM_EA_AltLightningScroll.label>pergaminho de relâmpago (cristal de tempestade)</TM_EA_AltLightningScroll.label>
+  <TM_EA_AltLightningStaff.label>cajado de relâmpago (cristais de tempestade)</TM_EA_AltLightningStaff.label>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_FireAetherHD.label>piro-éter</TM_EA_FireAetherHD.label>
+  <TM_EA_FireAetherHD.description>O éter ígneo aquece o corpo e aguça o combate, mas queima em caso de supersaturação.</TM_EA_FireAetherHD.description>
+  <TM_EA_FireAetherHD.stages.0.label>calor morno</TM_EA_FireAetherHD.stages.0.label>
+  <TM_EA_FireAetherHD.stages.1.label>saturação escaldante</TM_EA_FireAetherHD.stages.1.label>
+  <TM_EA_FrostAetherHD.label>crio-éter</TM_EA_FrostAetherHD.label>
+  <TM_EA_FrostAetherHD.description>O éter frio protege contra o calor e retarda a deterioração de alimentos, mas enrijece em caso de supersaturação.</TM_EA_FrostAetherHD.description>
+  <TM_EA_FrostAetherHD.stages.0.label>frio revigorante</TM_EA_FrostAetherHD.stages.0.label>
+  <TM_EA_FrostAetherHD.stages.1.label>saturação glacial</TM_EA_FrostAetherHD.stages.1.label>
+  <TM_EA_LightningAetherHD.label>éter de tempestade</TM_EA_LightningAetherHD.label>
+  <TM_EA_LightningAetherHD.description>A carga estática acelera movimentos e trabalho, mas prejudica a concentração em caso de supersaturação.</TM_EA_LightningAetherHD.description>
+  <TM_EA_LightningAetherHD.stages.0.label>carga estática</TM_EA_LightningAetherHD.stages.0.label>
+  <TM_EA_LightningAetherHD.stages.1.label>sobrecarga de arco</TM_EA_LightningAetherHD.stages.1.label>
+  <TM_EA_GaleAetherHD.label>éter de vendaval</TM_EA_GaleAetherHD.label>
+  <TM_EA_GaleAetherHD.description>A corrente etérea favorável acelera a corrida e dissipa vapores, atrapalhando levemente a mira no pico.</TM_EA_GaleAetherHD.description>
+  <TM_EA_GaleAetherHD.stages.0.label>vento favorável</TM_EA_GaleAetherHD.stages.0.label>
+  <TM_EA_GaleAetherHD.stages.1.label>rajada violenta</TM_EA_GaleAetherHD.stages.1.label>
+</LanguageData>
