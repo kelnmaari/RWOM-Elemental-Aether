@@ -18,4 +18,15 @@
   <TM_EA_CastGale>Порыв ветра ({0})</TM_EA_CastGale>
   <TM_EA_CastGaleDesc>Выпустить порыв ветра: отбрасывает пешек, тушит огонь и создаёт ветровой эфир для рассеивания миазмы.</TM_EA_CastGaleDesc>
   <TM_EA_UsesLeft>Зарядов осталось: {0} / {1}</TM_EA_UsesLeft>
+  <TM_EA_Set_Enabled>Включить симуляцию стихийного эфира</TM_EA_Set_Enabled>
+  <TM_EA_Set_ShowInImp>Показывать стихийный эфир во вкладке «Примеси» (F7)</TM_EA_Set_ShowInImp>
+  <TM_EA_Set_Infuse>Заряжать чистые кристаллы в оригинальном кристаллизаторе</TM_EA_Set_Infuse>
+  <TM_EA_Set_Exposure>Накладывать эффекты стихийного эфира на пешек</TM_EA_Set_Exposure>
+  <TM_EA_Set_Spoilage>Крио-эфир замедляет порчу свежей еды</TM_EA_Set_Spoilage>
+  <TM_EA_Set_HotTemp>Порог температуры для Пиро-комнаты: {0}°C</TM_EA_Set_HotTemp>
+  <TM_EA_Set_ColdTemp>Порог температуры для Крио-комнаты: {0}°C</TM_EA_Set_ColdTemp>
+  <TM_EA_Set_Wind>Порог сильного ветра (Ветер): {0}</TM_EA_Set_Wind>
+  <TM_EA_Set_EmitMult>Множитель накопления эфира: x{0}</TM_EA_Set_EmitMult>
+  <TM_EA_Set_Opacity>Непрозрачность оверлея: {0}%</TM_EA_Set_Opacity>
+  <TM_EA_Set_Reset>Сбросить по умолчанию</TM_EA_Set_Reset>
 </LanguageData>

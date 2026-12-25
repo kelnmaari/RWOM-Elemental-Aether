@@ -122,16 +122,98 @@ namespace TorannMagic.ElementalAether
         private static Texture2D cachedIcon;
     }
 
+    public sealed class ElementalAetherSettings : ModSettings
+    {
+        public static ElementalAetherSettings Instance;
+
+        public bool enabled = true;
+        public bool showInImpuritiesOverlay = true;
+        public bool infuseCrystallizer = true;
+        public bool applyPawnExposure = true;
+        public bool frostSlowsSpoilage = true;
+        public float hotRoomTemp = 40f;
+        public float coldRoomTemp = -5f;
+        public float strongWindSpeed = 1.15f;
+        public float emissionMultiplier = 1.0f;
+        public float overlayOpacity = 0.55f;
+
+        public override void ExposeData()
+        {
+            base.ExposeData();
+            Scribe_Values.Look(ref enabled, "enabled", true);
+            Scribe_Values.Look(ref showInImpuritiesOverlay, "showInImpuritiesOverlay", true);
+            Scribe_Values.Look(ref infuseCrystallizer, "infuseCrystallizer", true);
+            Scribe_Values.Look(ref applyPawnExposure, "applyPawnExposure", true);
+            Scribe_Values.Look(ref frostSlowsSpoilage, "frostSlowsSpoilage", true);
+            Scribe_Values.Look(ref hotRoomTemp, "hotRoomTemp", 40f);
+            Scribe_Values.Look(ref coldRoomTemp, "coldRoomTemp", -5f);
+            Scribe_Values.Look(ref strongWindSpeed, "strongWindSpeed", 1.15f);
+            Scribe_Values.Look(ref emissionMultiplier, "emissionMultiplier", 1.0f);
+            Scribe_Values.Look(ref overlayOpacity, "overlayOpacity", 0.55f);
+        }
+    }
+
+    public sealed class ElementalAetherMod : Mod
+    {
+        public ElementalAetherMod(ModContentPack content) : base(content)
+        {
+            ElementalAetherSettings.Instance = GetSettings<ElementalAetherSettings>();
+        }
+
+        public override string SettingsCategory() => "RWoM: Elemental Aether";
+
+        public override void DoSettingsWindowContents(Rect inRect)
+        {
+            var s = ElementalAetherSettings.Instance ??= GetSettings<ElementalAetherSettings>();
+            var l = new Listing_Standard();
+            l.Begin(inRect);
+            l.CheckboxLabeled("TM_EA_Set_Enabled".Translate(), ref s.enabled);
+            l.CheckboxLabeled("TM_EA_Set_ShowInImp".Translate(), ref s.showInImpuritiesOverlay);
+            l.CheckboxLabeled("TM_EA_Set_Infuse".Translate(), ref s.infuseCrystallizer);
+            l.CheckboxLabeled("TM_EA_Set_Exposure".Translate(), ref s.applyPawnExposure);
+            l.CheckboxLabeled("TM_EA_Set_Spoilage".Translate(), ref s.frostSlowsSpoilage);
+            l.Gap(8f);
+            l.Label("TM_EA_Set_HotTemp".Translate(Mathf.RoundToInt(s.hotRoomTemp)));
+            s.hotRoomTemp = Mathf.Round(l.Slider(s.hotRoomTemp, 25f, 80f));
+            l.Label("TM_EA_Set_ColdTemp".Translate(Mathf.RoundToInt(s.coldRoomTemp)));
+            s.coldRoomTemp = Mathf.Round(l.Slider(s.coldRoomTemp, -35f, 10f));
+            l.Label("TM_EA_Set_Wind".Translate(s.strongWindSpeed.ToString("F2")));
+            s.strongWindSpeed = (float)Math.Round(l.Slider(s.strongWindSpeed, 0.50f, 2.50f), 2);
+            l.Label("TM_EA_Set_EmitMult".Translate(s.emissionMultiplier.ToString("F2")));
+            s.emissionMultiplier = (float)Math.Round(l.Slider(s.emissionMultiplier, 0.25f, 3.00f), 2);
+            l.Label("TM_EA_Set_Opacity".Translate(Mathf.RoundToInt(s.overlayOpacity * 100f)));
+            s.overlayOpacity = (float)Math.Round(l.Slider(s.overlayOpacity, 0.15f, 0.90f), 2);
+            l.Gap(8f);
+            if (l.ButtonText("TM_EA_Set_Reset".Translate()))
+            {
+                s.enabled = true;
+                s.showInImpuritiesOverlay = true;
+                s.infuseCrystallizer = true;
+                s.applyPawnExposure = true;
+                s.frostSlowsSpoilage = true;
+                s.hotRoomTemp = 40f;
+                s.coldRoomTemp = -5f;
+                s.strongWindSpeed = 1.15f;
+                s.emissionMultiplier = 1.0f;
+                s.overlayOpacity = 0.55f;
+            }
+            l.End();
+        }
+    }
+
     public sealed class MapComponent_ElementalAether : MapComponent
     {
         public static bool ShowOverlay;
 
+        public static bool ShouldDrawOverlay =>
+            ShowOverlay
+            || ((ElementalAetherSettings.Instance?.showInImpuritiesOverlay ?? true)
+                && MapComponent_AetherFlow.ShowManaFlowOverlay
+                && MapComponent_AetherFlow.OverlaySubMode == AetherOverlaySubMode.Impurities);
+
         private const int StepIntervalTicks = 120;
         private const int PawnAndFoodIntervalTicks = 250;
         private const int MaxActiveCells = 2400;
-        private const float HotRoomTemp = 45f;
-        private const float ColdRoomTemp = -10f;
-        private const float StrongWindSpeed = 1.25f;
 
         private Dictionary<int, ElementalCell> cells = new Dictionary<int, ElementalCell>();
         private HashSet<string> pureOnlyCrystallizers = new HashSet<string>();
@@ -270,8 +352,16 @@ namespace TorannMagic.ElementalAether
             }
         }
 
+        public override void FinalizeInit()
+        {
+            base.FinalizeInit();
+            if ((ElementalAetherSettings.Instance?.enabled ?? true) && cells.Count == 0)
+                SampleSources();
+        }
+
         public override void MapComponentTick()
         {
+            if (!(ElementalAetherSettings.Instance?.enabled ?? true)) return;
             int tick = Find.TickManager?.TicksGame ?? 0;
             if (tick <= 0) return;
 
@@ -284,28 +374,35 @@ namespace TorannMagic.ElementalAether
 
             if (tick % PawnAndFoodIntervalTicks == 0 && cells.Count > 0)
             {
-                ApplyPawnExposure();
-                ApplyFrostPreservation();
+                if (ElementalAetherSettings.Instance?.applyPawnExposure ?? true)
+                    ApplyPawnExposure();
+                if (ElementalAetherSettings.Instance?.frostSlowsSpoilage ?? true)
+                    ApplyFrostPreservation();
             }
         }
 
         private void SampleSources()
         {
+            var s = ElementalAetherSettings.Instance;
+            float mult = s != null ? Mathf.Clamp(s.emissionMultiplier, 0.25f, 3.0f) : 1.0f;
+            float hotTemp = s?.hotRoomTemp ?? 40f;
+            float coldTemp = s?.coldRoomTemp ?? -5f;
+            float strongWind = s?.strongWindSpeed ?? 1.15f;
+
             // 1. Active Fire -> Fire aether
             var fires = map.listerThings?.ThingsOfDef(ThingDefOf.Fire);
             if (fires != null && fires.Count > 0)
             {
-                int cap = Math.Min(fires.Count, 40);
+                int cap = Math.Min(fires.Count, 50);
                 for (int i = 0; i < cap; i++)
                 {
                     var f = fires[i];
                     if (f != null && f.Spawned)
-                        AddElementRadial(f.Position, 1.5f, ElementalKind.Fire, 0.22f);
+                        AddElementRadial(f.Position, 1.9f, ElementalKind.Fire, 0.28f * mult);
                 }
             }
 
-            // 2. Hot / Cold rooms (sampled sparsely across each room)
-            visitedRooms.Clear();
+            // 1b. Lit TorchLamps & Campfires -> gentle Fire aether
             var buildings = map.listerBuildings?.allBuildingsColonist;
             if (buildings != null)
             {
@@ -313,47 +410,59 @@ namespace TorannMagic.ElementalAether
                 {
                     Building b = buildings[i];
                     if (b == null || !b.Spawned) continue;
-                    Room room = b.GetRoom();
-                    if (room == null || room.PsychologicallyOutdoors || !visitedRooms.Add(room.ID)) continue;
-                    float temp = room.Temperature;
-                    if (temp >= HotRoomTemp)
+                    string dn = b.def.defName;
+                    if (dn == "TorchLamp" || dn == "Campfire")
                     {
-                        float strength = Mathf.Clamp((temp - HotRoomTemp) / 40f * 0.14f + 0.05f, 0.04f, 0.18f);
-                        EmitInRoom(room, ElementalKind.Fire, strength, 18);
+                        var refuel = b.GetComp<CompRefuelable>();
+                        if (refuel == null || refuel.HasFuel)
+                            AddElementRadial(b.Position, dn == "Campfire" ? 2.1f : 1.4f, ElementalKind.Fire, (dn == "Campfire" ? 0.22f : 0.12f) * mult);
                     }
-                    else if (temp <= ColdRoomTemp)
+                }
+            }
+
+            // 2. Hot / Cold rooms via RegionGrid.AllRooms (catches empty burning rooms and freezers reliably!)
+            var allRooms = map.regionGrid?.AllRooms;
+            if (allRooms != null)
+            {
+                for (int i = 0; i < allRooms.Count; i++)
+                {
+                    Room room = allRooms[i];
+                    if (room == null || room.PsychologicallyOutdoors || room.CellCount <= 0) continue;
+                    float temp = room.Temperature;
+                    if (temp >= hotTemp)
                     {
-                        float strength = Mathf.Clamp((ColdRoomTemp - temp) / 30f * 0.14f + 0.06f, 0.05f, 0.18f);
-                        EmitInRoom(room, ElementalKind.Frost, strength, 18);
+                        float strength = Mathf.Clamp((temp - hotTemp) / 35f * 0.18f + 0.08f, 0.06f, 0.26f) * mult;
+                        EmitInRoom(room, ElementalKind.Fire, strength, 40);
+                    }
+                    else if (temp <= coldTemp)
+                    {
+                        float strength = Mathf.Clamp((coldTemp - temp) / 25f * 0.18f + 0.09f, 0.07f, 0.26f) * mult;
+                        EmitInRoom(room, ElementalKind.Frost, strength, 40);
                     }
                 }
             }
 
             // 3. Strong wind outdoors -> Gale aether (sampled near player buildings / crystallizers)
             float wind = map.windManager?.WindSpeed ?? 0f;
-            if (wind >= StrongWindSpeed)
+            if (wind >= strongWind && buildings != null)
             {
-                float galePulse = Mathf.Clamp((wind - StrongWindSpeed) * 0.22f + 0.08f, 0.06f, 0.28f);
-                if (buildings != null)
+                float galePulse = Mathf.Clamp((wind - strongWind) * 0.22f + 0.10f, 0.08f, 0.30f) * mult;
+                int emitted = 0;
+                for (int i = 0; i < buildings.Count && emitted < 24; i++)
                 {
-                    int emitted = 0;
-                    for (int i = 0; i < buildings.Count && emitted < 24; i++)
+                    Building b = buildings[i];
+                    if (b == null || !b.Spawned || b.Position.Roofed(map)) continue;
+                    if (b.def.defName.StartsWith("TM_AetherCrystallizer", StringComparison.Ordinal) ||
+                        b.def.defName == "TM_EA_LightningRod" ||
+                        (i % 5 == 0))
                     {
-                        Building b = buildings[i];
-                        if (b == null || !b.Spawned || b.Position.Roofed(map)) continue;
-                        if (b.def.defName.StartsWith("TM_AetherCrystallizer", StringComparison.Ordinal) ||
-                            b.def.defName == "TM_EA_LightningRod" ||
-                            (i % 5 == 0))
-                        {
-                            AddElementRadial(b.Position, 2.2f, ElementalKind.Gale, galePulse);
-                            emitted++;
-                        }
+                        AddElementRadial(b.Position, 2.2f, ElementalKind.Gale, galePulse);
+                        emitted++;
                     }
                 }
             }
 
-            // 4. Optional Aether Bastion synergy: Wild Surge near Discharger? Handled safely without hard dep.
-            // 5. Outdoor snowing subzero -> gentle Frost around crystallizers
+            // 4. Outdoor snowing subzero -> gentle Frost around crystallizers
             if ((map.weatherManager?.curWeather?.snowRate ?? 0f) > 0.2f && map.mapTemperature.OutdoorTemp <= -5f && buildings != null)
             {
                 for (int i = 0; i < buildings.Count; i++)
@@ -361,7 +470,7 @@ namespace TorannMagic.ElementalAether
                     Building b = buildings[i];
                     if (b == null || !b.Spawned || b.Position.Roofed(map)) continue;
                     if (b.def.defName.StartsWith("TM_AetherCrystallizer", StringComparison.Ordinal))
-                        AddElementRadial(b.Position, 1.9f, ElementalKind.Frost, 0.14f);
+                        AddElementRadial(b.Position, 1.9f, ElementalKind.Frost, 0.16f * mult);
                 }
             }
         }
@@ -385,7 +494,8 @@ namespace TorannMagic.ElementalAether
             removeBuffer.Clear();
 
             var aether = MapComponent_AetherFlow.For(map);
-            bool windy = (map.windManager?.WindSpeed ?? 0f) >= StrongWindSpeed;
+            float strongWind = ElementalAetherSettings.Instance?.strongWindSpeed ?? 1.15f;
+            bool windy = (map.windManager?.WindSpeed ?? 0f) >= strongWind;
             bool raining = (map.weatherManager?.curWeather?.rainRate ?? 0f) > 0.25f;
 
             for (int i = 0; i < keysBuffer.Count; i++)
@@ -529,18 +639,34 @@ namespace TorannMagic.ElementalAether
             }
         }
 
+        private static readonly Dictionary<int, Material> OverlayMaterialCache = new Dictionary<int, Material>();
+
+        private static Material GetOverlayMaterial(ElementalKind dom, float alpha)
+        {
+            int bucket = Mathf.Clamp(Mathf.RoundToInt(alpha * 25f), 1, 25);
+            int key = ((int)dom << 8) | bucket;
+            if (!OverlayMaterialCache.TryGetValue(key, out Material mat) || mat == null)
+            {
+                Color col = ElementalAetherUtility.ColorFor(dom);
+                col.a = bucket / 25f;
+                mat = SolidColorMaterials.SimpleSolidColorMaterial(col);
+                OverlayMaterialCache[key] = mat;
+            }
+            return mat;
+        }
+
         public override void MapComponentUpdate()
         {
-            if (!ShowOverlay || Find.CurrentMap != map || cells.Count == 0) return;
+            if (!ShouldDrawOverlay || Find.CurrentMap != map || cells.Count == 0) return;
+            float maxAlpha = ElementalAetherSettings.Instance?.overlayOpacity ?? 0.55f;
             foreach (var kv in cells)
             {
                 ElementalKind dom = kv.Value.Dominant(out float strength);
-                if (dom == ElementalKind.None || strength < 0.08f) continue;
+                if (dom == ElementalKind.None || strength < 0.06f) continue;
                 IntVec3 c = map.cellIndices.IndexToCell(kv.Key);
                 if (!c.InBounds(map) || c.Fogged(map)) continue;
-                Color col = ElementalAetherUtility.ColorFor(dom);
-                col.a = Mathf.Clamp(strength * 0.45f, 0.06f, 0.48f);
-                Material mat = SolidColorMaterials.SimpleSolidColorMaterial(col);
+                float alpha = Mathf.Clamp(strength * maxAlpha, 0.08f, maxAlpha);
+                Material mat = GetOverlayMaterial(dom, alpha);
                 Vector3 pos = c.ToVector3ShiftedWithAltitude(AltitudeLayer.MoteOverheadLow);
                 GenDraw.DrawMeshNowOrLater(MeshPool.plane10, pos, Quaternion.identity, mat, false);
             }
@@ -880,6 +1006,7 @@ namespace TorannMagic.ElementalAether
         {
             // Only infuse Pure Mana batches; never hijack Necrotic/Wild/Anima/Void impurity crystallization.
             if (impuritySlot >= 0 || __instance?.parent?.Map == null) return true;
+            if (!(ElementalAetherSettings.Instance?.infuseCrystallizer ?? true)) return true;
             var ea = MapComponent_ElementalAether.For(__instance.parent.Map);
             if (ea == null || ea.IsPureOnly(__instance.parent)) return true;
 
@@ -961,12 +1088,53 @@ namespace TorannMagic.ElementalAether
         }
     }
 
+    [HarmonyPatch(typeof(AetherOverlayUI), "DrawHoveredCellReadout")]
+    internal static class Patch_AetherOverlayUI_ElementalReadout
+    {
+        private static void Postfix(IntVec3 cell)
+        {
+            Map map = Find.CurrentMap;
+            if (map == null || !cell.InBounds(map) || cell.Fogged(map)) return;
+            var ea = MapComponent_ElementalAether.For(map);
+            if (ea == null) return;
+            var ec = ea.GetCell(cell);
+            if (ec.IsEmpty) return;
+
+            var parts = new List<string>(4);
+            if (ec.fire >= 0.03f) parts.Add($"{ElementalAetherUtility.Label(ElementalKind.Fire)}: {Mathf.RoundToInt(ec.fire * 100)}%");
+            if (ec.frost >= 0.03f) parts.Add($"{ElementalAetherUtility.Label(ElementalKind.Frost)}: {Mathf.RoundToInt(ec.frost * 100)}%");
+            if (ec.lightning >= 0.03f) parts.Add($"{ElementalAetherUtility.Label(ElementalKind.Lightning)}: {Mathf.RoundToInt(ec.lightning * 100)}%");
+            if (ec.gale >= 0.03f) parts.Add($"{ElementalAetherUtility.Label(ElementalKind.Gale)}: {Mathf.RoundToInt(ec.gale * 100)}%");
+            if (parts.Count == 0) return;
+
+            ElementalKind dom = ec.Dominant(out _);
+            string text = string.Join(" · ", parts);
+            GameFont prevFont = Text.Font;
+            TextAnchor prevAnchor = Text.Anchor;
+            Text.Font = GameFont.Tiny;
+            Text.Anchor = TextAnchor.MiddleLeft;
+            float boxW = Text.CalcSize(text).x + 18f;
+            float boxH = 22f;
+            Vector2 mouse = Event.current.mousePosition;
+            float bx = Mathf.Min(mouse.x + 18f, UI.screenWidth - boxW - 8f);
+            float by = Mathf.Min(UI.screenHeight - boxH - 8f, mouse.y + 4f);
+            Rect box = new Rect(bx, by, boxW, boxH);
+            Color col = ElementalAetherUtility.ColorFor(dom);
+            Widgets.DrawBoxSolidWithOutline(box, new Color(0.07f, 0.10f, 0.14f, 0.90f), col);
+            GUI.color = Color.Lerp(col, Color.white, 0.35f);
+            Widgets.Label(new Rect(box.x + 8f, box.y + 2f, box.width - 14f, 18f), text);
+            GUI.color = Color.white;
+            Text.Font = prevFont;
+            Text.Anchor = prevAnchor;
+        }
+    }
+
     [HarmonyPatch(typeof(MouseoverReadout), nameof(MouseoverReadout.MouseoverReadoutOnGUI))]
     internal static class Patch_MouseoverReadout_ElementalAether
     {
         private static void Postfix()
         {
-            if (!MapComponent_ElementalAether.ShowOverlay || Event.current.type != EventType.Repaint) return;
+            if (!MapComponent_ElementalAether.ShowOverlay || MapComponent_AetherFlow.ShowManaFlowOverlay || Event.current.type != EventType.Repaint) return;
             Map map = Find.CurrentMap;
             if (map == null) return;
             IntVec3 cell = UI.MouseCell();

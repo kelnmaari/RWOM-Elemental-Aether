@@ -18,4 +18,15 @@
   <TM_EA_CastGale>Gale Burst ({0})</TM_EA_CastGale>
   <TM_EA_CastGaleDesc>Unleash a burst of wind that pushes pawns back, extinguishes fires, and leaves Gale Aether to clear miasma.</TM_EA_CastGaleDesc>
   <TM_EA_UsesLeft>Charges left: {0} / {1}</TM_EA_UsesLeft>
+  <TM_EA_Set_Enabled>Enable Elemental Aether simulation</TM_EA_Set_Enabled>
+  <TM_EA_Set_ShowInImp>Show Elemental Aether in Aether Flow "Impurities" tab</TM_EA_Set_ShowInImp>
+  <TM_EA_Set_Infuse>Infuse original Aether Crystallizer (Pure batches)</TM_EA_Set_Infuse>
+  <TM_EA_Set_Exposure>Apply pawn elemental exposure hediffs</TM_EA_Set_Exposure>
+  <TM_EA_Set_Spoilage>Cryo Aether slows fresh food spoilage</TM_EA_Set_Spoilage>
+  <TM_EA_Set_HotTemp>Pyro room temperature threshold: {0}C</TM_EA_Set_HotTemp>
+  <TM_EA_Set_ColdTemp>Cryo room temperature threshold: {0}C</TM_EA_Set_ColdTemp>
+  <TM_EA_Set_Wind>Gale strong wind threshold: {0}</TM_EA_Set_Wind>
+  <TM_EA_Set_EmitMult>Emission rate multiplier: x{0}</TM_EA_Set_EmitMult>
+  <TM_EA_Set_Opacity>Overlay opacity: {0}%</TM_EA_Set_Opacity>
+  <TM_EA_Set_Reset>Reset to defaults</TM_EA_Set_Reset>
 </LanguageData>
