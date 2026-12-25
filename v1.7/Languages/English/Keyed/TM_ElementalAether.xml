@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Fire>Pyro</TM_EA_Fire>
+  <TM_EA_Frost>Cryo</TM_EA_Frost>
+  <TM_EA_Lightning>Storm</TM_EA_Lightning>
+  <TM_EA_Gale>Gale</TM_EA_Gale>
+  <TM_EA_None>None</TM_EA_None>
+  <TM_EA_CrystInfuseOn>Elemental: Auto</TM_EA_CrystInfuseOn>
+  <TM_EA_CrystPureOnly>Elemental: Pure only</TM_EA_CrystPureOnly>
+  <TM_EA_CrystInfuseDesc>When Auto is enabled, Pure Mana batches finished inside a strong elemental aether pocket (25%+) infuse into a Pyro, Cryo, Storm, or Gale Crystal instead of a Pure Mana Crystal.</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInspectReady>Elemental aether: {0} ({1}%) — next pure crystal will infuse</TM_EA_CrystInspectReady>
+  <TM_EA_CrystInspectLow>Elemental aether: {0} ({1}%) — below 25% threshold</TM_EA_CrystInspectLow>
+  <TM_EA_CrystInspectPureOnly>Elemental aether: {0} ({1}%) — Pure only mode</TM_EA_CrystInspectPureOnly>
+  <TM_EA_LightningRod_Inspect>Strikes absorbed: {0} (attraction radius: {1} cells)</TM_EA_LightningRod_Inspect>
+  <TM_EA_OverlayTooltip>Toggle Elemental Aether overlay (Pyro / Cryo / Storm / Gale).</TM_EA_OverlayTooltip>
+  <TM_EA_CastFrost>Frost Shard ({0})</TM_EA_CastFrost>
+  <TM_EA_CastFrostDesc>Launch a Frost Shard that deals frostbite damage, chills nearby pawns, and creates Frost Aether.</TM_EA_CastFrostDesc>
+  <TM_EA_CastGale>Gale Burst ({0})</TM_EA_CastGale>
+  <TM_EA_CastGaleDesc>Unleash a burst of wind that pushes pawns back, extinguishes fires, and leaves Gale Aether to clear miasma.</TM_EA_CastGaleDesc>
+  <TM_EA_UsesLeft>Charges left: {0} / {1}</TM_EA_UsesLeft>
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Crystal_Fire.label>пиро-кристалл эфира</TM_EA_Crystal_Fire.label>
+  <TM_EA_Crystal_Fire.description>Чистая мана, сконденсированная в огненном эфире (от огня или комнат 45°C+). Используется в альтернативных рецептах огненных жезлов, посохов и свитков огненного шара.</TM_EA_Crystal_Fire.description>
+  <TM_EA_Crystal_Frost.label>крио-кристалл эфира</TM_EA_Crystal_Frost.label>
+  <TM_EA_Crystal_Frost.description>Чистая мана, сконденсированная в холодном эфире (комнаты −10°C и ниже или сильный снегопад). Используется для ледяных жезлов, Winter's Reign и свитков/посохов ледяного осколка.</TM_EA_Crystal_Frost.description>
+  <TM_EA_Crystal_Lightning.label>грозовой кристалл эфира</TM_EA_Crystal_Lightning.label>
+  <TM_EA_Crystal_Lightning.description>Чистая мана, сконденсированная после ударов молний или рядом с громоотводом. Используется для грозовых жезлов, свитков и посохов молнии.</TM_EA_Crystal_Lightning.description>
+  <TM_EA_Crystal_Gale.label>ветровой кристалл эфира</TM_EA_Crystal_Gale.label>
+  <TM_EA_Crystal_Gale.description>Чистая мана, сконденсированная на сильном ветру. Используется для создания свитков и посохов порыва ветра.</TM_EA_Crystal_Gale.description>
+  <TM_EA_LightningRod.label>арканный громоотвод</TM_EA_LightningRod.label>
+  <TM_EA_LightningRod.description>Заземлённый медно-стальной шпиль, притягивающий молнии в грозу (65% шанс в радиусе 22 клеток) и накапливающий облако грозового эфира. Ставьте рядом с кристаллизатором эфира.</TM_EA_LightningRod.description>
+  <TM_EA_CastScroll_Frost.label>свиток ледяного осколка</TM_EA_CastScroll_Frost.label>
+  <TM_EA_CastScroll_Frost.description>Одноразовый свиток на крио-эфире. Запускает ледяной осколок (16 урона обморожением, охлаждение и облако крио-эфира). Не требует маны или изучения.</TM_EA_CastScroll_Frost.description>
+  <TM_EA_SpellStaff_Frost.label>заряженный посох ледяного осколка</TM_EA_SpellStaff_Frost.label>
+  <TM_EA_SpellStaff_Frost.description>Посох на 10 зарядов ледяного осколка. Не требует маны или изучения.</TM_EA_SpellStaff_Frost.description>
+  <TM_EA_CastScroll_Gale.label>свиток порыва ветра</TM_EA_CastScroll_Gale.label>
+  <TM_EA_CastScroll_Gale.description>Одноразовый свиток на ветровом эфире. Отбрасывает врагов, тушит пожары и рассеивает миазму. Не требует маны или изучения.</TM_EA_CastScroll_Gale.description>
+  <TM_EA_SpellStaff_Gale.label>заряженный посох порыва ветра</TM_EA_SpellStaff_Gale.label>
+  <TM_EA_SpellStaff_Gale.description>Посох на 10 зарядов порыва ветра. Не требует маны или изучения.</TM_EA_SpellStaff_Gale.description>
+</LanguageData>

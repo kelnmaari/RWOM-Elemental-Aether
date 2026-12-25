@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RWoM: Elemental Aether</name>
+  <author>HUGINN (RWoM original author: Torann)</author>
+  <packageId>huginn.rwom.elementalaether</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>1.7.2.0</modVersion>
+  <url>https://github.com/kelnmaari/RWOM-Elemental-Aether</url>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Torann.ARimworldOfMagic</packageId>
+      <displayName>A RimWorld of Magic: Aetheric</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3823345404</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>huginn.rwom.core</li>
+    <li>Torann.ARimworldOfMagic</li>
+    <li>huginn.rwom.aetherbastion</li>
+  </loadAfter>
+  <description>[b]RWoM: Elemental Aether[/b] adds a lightweight sparse Elemental Aether layer (Fire, Frost, Lightning, Gale) on top of RWoM's viscous Aether Flow simulation:
+[list]
+[*][b]Dynamic Elemental Sources[/b]: Fire aether rises from active flames and hot rooms (45C+); Frost aether settles in cold rooms (-10C or below) and slows food spoilage; Lightning aether surges from lightning strikes (and the buildable [b]Lightning Rod[/b]); Gale aether gathers during strong winds outdoors and pushes other aethers downwind.
+[*][b]Original Aether Crystallizer Integration[/b]: all 3 tiers of RWoM's existing Aether Crystallizer automatically infuse pure mana into Fire, Frost, Lightning, or Gale crystals when placed inside an elemental pocket (with a per-building toggle for Pure only).
+[*][b]Elemental Pawn Effects &amp; Reactions[/b]: balanced two-stage exposure hediffs (helpful at moderate density, risky at high saturation). Fire + Frost mutually annihilate into steam; Lightning + Frost conducts; Gale disperses and blows other aethers downwind.
+[*][b]Crystal Crafting, Scrolls &amp; Staves[/b]: alternative recipes for RWoM's Fire/Ice/Lightning wands, staves, and spell items using elemental crystals, plus brand-new [b]Frost Shard[/b] and [b]Gale Burst[/b] cast scrolls and charged staves.
+[*][b]Compact Overlay[/b]: toggleable bottom-right overlay button with color-coded cells and live mouseover percentages.
+[/list]
+Languages: English, Russian.</description>
+</ModMetaData>

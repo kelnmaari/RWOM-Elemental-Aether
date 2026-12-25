@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Fire>Пиро</TM_EA_Fire>
+  <TM_EA_Frost>Крио</TM_EA_Frost>
+  <TM_EA_Lightning>Гроза</TM_EA_Lightning>
+  <TM_EA_Gale>Ветер</TM_EA_Gale>
+  <TM_EA_None>Нет</TM_EA_None>
+  <TM_EA_CrystInfuseOn>Стихия: Авто</TM_EA_CrystInfuseOn>
+  <TM_EA_CrystPureOnly>Стихия: Только чистый</TM_EA_CrystPureOnly>
+  <TM_EA_CrystInfuseDesc>В режиме «Авто» партия чистого эфира, завершённая в сильном кармане стихийного эфира (25%+), преобразуется в Пиро-, Крио-, Грозовой или Ветровой кристалл вместо обычного чистого кристалла.</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInspectReady>Стихийный эфир: {0} ({1}%) — следующий чистый кристалл будет заряжен</TM_EA_CrystInspectReady>
+  <TM_EA_CrystInspectLow>Стихийный эфир: {0} ({1}%) — ниже порога 25%</TM_EA_CrystInspectLow>
+  <TM_EA_CrystInspectPureOnly>Стихийный эфир: {0} ({1}%) — режим «Только чистый»</TM_EA_CrystInspectPureOnly>
+  <TM_EA_LightningRod_Inspect>Принято ударов молний: {0} (радиус притяжения: {1} кл.)</TM_EA_LightningRod_Inspect>
+  <TM_EA_OverlayTooltip>Показать/скрыть слой стихийного эфира (Пиро / Крио / Гроза / Ветер).</TM_EA_OverlayTooltip>
+  <TM_EA_CastFrost>Ледяной осколок ({0})</TM_EA_CastFrost>
+  <TM_EA_CastFrostDesc>Выпустить ледяной осколок: урон от обморожения, охлаждение целей и выброс крио-эфира.</TM_EA_CastFrostDesc>
+  <TM_EA_CastGale>Порыв ветра ({0})</TM_EA_CastGale>
+  <TM_EA_CastGaleDesc>Выпустить порыв ветра: отбрасывает пешек, тушит огонь и создаёт ветровой эфир для рассеивания миазмы.</TM_EA_CastGaleDesc>
+  <TM_EA_UsesLeft>Зарядов осталось: {0} / {1}</TM_EA_UsesLeft>
+</LanguageData>

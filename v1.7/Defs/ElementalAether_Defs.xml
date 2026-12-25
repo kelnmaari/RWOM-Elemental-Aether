@@ -1,0 +1,601 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- ========== 4 Elemental Mana Crystals ========== -->
+  <ThingDef Name="TM_EA_CrystalBase" Abstract="True">
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <altitudeLayer>Item</altitudeLayer>
+    <alwaysHaulable>true</alwaysHaulable>
+    <selectable>true</selectable>
+    <rotatable>false</rotatable>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <useHitPoints>true</useHitPoints>
+    <stackLimit>25</stackLimit>
+    <pathCost>10</pathCost>
+    <techLevel>Medieval</techLevel>
+    <tradeability>All</tradeability>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Mass>0.4</Mass>
+      <MarketValue>95</MarketValue>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_EA_CrystalBase">
+    <defName>TM_EA_Crystal_Fire</defName>
+    <label>pyro aether crystal</label>
+    <description>Pure mana condensed inside a pocket of fiery aether (from open flames or rooms at 45C+). Used in alternative crafting recipes for fire wands, blazing staves, and fireball scrolls/staves.</description>
+    <graphicData>
+      <texPath>Items/ElementalAether/Crystal_Fire</texPath>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_EA_CrystalBase">
+    <defName>TM_EA_Crystal_Frost</defName>
+    <label>cryo aether crystal</label>
+    <description>Pure mana condensed inside a cold pocket of frost aether (rooms at -10C or below, or heavy blizzards). Used for ice wands, Winter's Reign, and Frost Shard scrolls/staves.</description>
+    <graphicData>
+      <texPath>Items/ElementalAether/Crystal_Frost</texPath>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_EA_CrystalBase">
+    <defName>TM_EA_Crystal_Lightning</defName>
+    <label>storm aether crystal</label>
+    <description>Pure mana condensed from lightning-struck ground or near an arcane lightning rod. Used for lightning wands and lightning scrolls/staves.</description>
+    <graphicData>
+      <texPath>Items/ElementalAether/Crystal_Lightning</texPath>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_EA_CrystalBase">
+    <defName>TM_EA_Crystal_Gale</defName>
+    <label>gale aether crystal</label>
+    <description>Pure mana condensed in howling winds outdoors. Used to craft Gale Burst scrolls and staves that knock foes back, extinguish fires, and disperse miasma.</description>
+    <graphicData>
+      <texPath>Items/ElementalAether/Crystal_Gale</texPath>
+    </graphicData>
+  </ThingDef>
+
+  <!-- ========== 4 Elemental Exposure Hediffs ========== -->
+  <HediffDef>
+    <defName>TM_EA_FireAetherHD</defName>
+    <label>pyro aether</label>
+    <description>Ambient fiery aether warms the body and sharpens combat edge, though heavy saturation causes heat strain.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>0.2</initialSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-4.5</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>0.1</minSeverity>
+        <label>warm ember</label>
+        <statOffsets>
+          <ComfyTemperatureMin>-6</ComfyTemperatureMin>
+          <MeleeHitChance>1.5</MeleeHitChance>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.65</minSeverity>
+        <label>scorching saturation</label>
+        <painOffset>0.06</painOffset>
+        <statOffsets>
+          <ComfyTemperatureMax>-8</ComfyTemperatureMax>
+          <MeleeHitChance>2.5</MeleeHitChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_EA_FrostAetherHD</defName>
+    <label>cryo aether</label>
+    <description>Crisp frost aether shields against heat and preserves nearby food, though dense pockets chill limbs.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>0.2</initialSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-4.5</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>0.1</minSeverity>
+        <label>crisp chill</label>
+        <statOffsets>
+          <ComfyTemperatureMax>8</ComfyTemperatureMax>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.65</minSeverity>
+        <label>rime saturation</label>
+        <statOffsets>
+          <ComfyTemperatureMax>12</ComfyTemperatureMax>
+          <MoveSpeed>-0.35</MoveSpeed>
+          <WorkSpeedGlobal>-0.15</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_EA_LightningAetherHD</defName>
+    <label>storm aether</label>
+    <description>Crackling static quickens reflexes and work speed, but heavy saturation strains concentration.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>0.2</initialSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-5.0</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>0.1</minSeverity>
+        <label>static charge</label>
+        <statOffsets>
+          <MoveSpeed>0.25</MoveSpeed>
+          <WorkSpeedGlobal>0.10</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.65</minSeverity>
+        <label>arc overload</label>
+        <painOffset>0.05</painOffset>
+        <statOffsets>
+          <MoveSpeed>0.35</MoveSpeed>
+          <WorkSpeedGlobal>0.12</WorkSpeedGlobal>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.10</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_EA_GaleAetherHD</defName>
+    <label>gale aether</label>
+    <description>Rushing wind aether carries pawns faster and disperses surrounding vapors, slightly disrupting aim at peak gusts.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>0.2</initialSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-5.0</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>0.1</minSeverity>
+        <label>tailwind</label>
+        <statOffsets>
+          <MoveSpeed>0.35</MoveSpeed>
+        </statOffsets>
+      </li>
+      <li>
+        <minSeverity>0.65</minSeverity>
+        <label>buffeting gale</label>
+        <statOffsets>
+          <MoveSpeed>0.55</MoveSpeed>
+          <ShootingAccuracyPawn>-2.0</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ========== Lightning Rod Building ========== -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_EA_LightningRod</defName>
+    <label>arcane lightning rod</label>
+    <description>A grounded copper-and-steel spire that attracts nearby lightning strikes during thunderstorms (65% chance within 22 cells) and condenses them into a rich cloud of Storm Aether. Place next to an Aether Crystallizer to harvest Storm Aether Crystals reliably.</description>
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Buildings/ElementalAether/LightningRod</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <uiIconPath>Buildings/ElementalAether/LightningRod</uiIconPath>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <designationCategory>TM_RWoM</designationCategory>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>1600</WorkToBuild>
+      <Mass>12</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <Steel>45</Steel>
+      <RawMagicyte>20</RawMagicyte>
+    </costList>
+    <researchPrerequisites>
+      <li>TM_ArcaneConstruction</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="TorannMagic.ElementalAether.CompProperties_LightningRod">
+        <attractRadius>22</attractRadius>
+        <chargeRadius>2.9</chargeRadius>
+        <chargeAmount>0.85</chargeAmount>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- ========== New Frost & Gale Scrolls / Charged Staves ========== -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>TM_EA_FrostShardProjectile</defName>
+    <label>frost shard</label>
+    <thingClass>TorannMagic.ElementalAether.Projectile_EA_FrostShard</thingClass>
+    <graphicData>
+      <texPath>Items/ElementalAether/Crystal_Frost</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.65,0.65)</drawSize>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <projectile>
+      <damageDef>Frostbite</damageDef>
+      <damageAmountBase>16</damageAmountBase>
+      <speed>28</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_CastScrollBase">
+    <defName>TM_EA_CastScroll_Frost</defName>
+    <label>frost shard scroll</label>
+    <description>Single-use scroll infused with cryo aether. Launches a Frost Shard (16 frostbite damage, chills targets, leaves a pocket of Frost Aether). Anyone can use it without mana or learning.</description>
+    <graphicData>
+      <texPath>Items/ElementalAether/Scroll_Frost</texPath>
+    </graphicData>
+    <comps>
+      <li Class="TorannMagic.ElementalAether.CompProperties_ElementalSpellItem">
+        <spell>FrostShard</spell>
+        <maxUses>1</maxUses>
+        <requiresEquipped>false</requiresEquipped>
+        <range>22</range>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_SpellStaffBase">
+    <defName>TM_EA_SpellStaff_Frost</defName>
+    <label>charged frost shard staff</label>
+    <description>A charged staff holding 10 Frost Shard casts (16 frostbite damage, chills targets, leaves a pocket of Frost Aether). Anyone can use it without mana or learning.</description>
+    <graphicData>
+      <texPath>Items/ElementalAether/Staff_Frost</texPath>
+    </graphicData>
+    <comps>
+      <li Class="TorannMagic.ElementalAether.CompProperties_ElementalSpellItem">
+        <spell>FrostShard</spell>
+        <maxUses>10</maxUses>
+        <requiresEquipped>true</requiresEquipped>
+        <range>24</range>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_CastScrollBase">
+    <defName>TM_EA_CastScroll_Gale</defName>
+    <label>gale burst scroll</label>
+    <description>Single-use scroll infused with gale aether. Unleashes a burst of wind that knocks enemies back, extinguishes fires, and leaves Gale Aether to clear miasma. Anyone can use it without mana or learning.</description>
+    <graphicData>
+      <texPath>Items/ElementalAether/Scroll_Gale</texPath>
+    </graphicData>
+    <comps>
+      <li Class="TorannMagic.ElementalAether.CompProperties_ElementalSpellItem">
+        <spell>GaleBurst</spell>
+        <maxUses>1</maxUses>
+        <requiresEquipped>false</requiresEquipped>
+        <range>20</range>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_SpellStaffBase">
+    <defName>TM_EA_SpellStaff_Gale</defName>
+    <label>charged gale burst staff</label>
+    <description>A charged staff holding 10 Gale Burst casts that knock foes back, extinguish fires, and disperse miasma. Anyone can use it without mana or learning.</description>
+    <graphicData>
+      <texPath>Items/ElementalAether/Staff_Gale</texPath>
+    </graphicData>
+    <comps>
+      <li Class="TorannMagic.ElementalAether.CompProperties_ElementalSpellItem">
+        <spell>GaleBurst</spell>
+        <maxUses>10</maxUses>
+        <requiresEquipped>true</requiresEquipped>
+        <range>22</range>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- ========== Recipes for New Frost & Gale Spell Items ========== -->
+  <RecipeDef>
+    <defName>TM_EA_MakeScroll_Frost</defName>
+    <label>craft frost shard scroll</label>
+    <description>Craft a Frost Shard cast scroll using a Cryo Aether Crystal (no learned spell required).</description>
+    <jobString>crafting frost shard scroll.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Tailor</effectWorking>
+    <soundWorking>Recipe_Tailor</soundWorking>
+    <workAmount>700</workAmount>
+    <researchPrerequisite>TM_MagicScribing</researchPrerequisite>
+    <recipeUsers><li>TableMagicPrinter</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Frost</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>8</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_EA_Crystal_Frost</li><li>Cloth</li></thingDefs></fixedIngredientFilter>
+    <products><TM_EA_CastScroll_Frost>1</TM_EA_CastScroll_Frost></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_EA_MakeStaff_Frost</defName>
+    <label>craft charged frost shard staff</label>
+    <description>Bind Cryo Aether Crystals into a 10-charge Frost Shard staff.</description>
+    <jobString>crafting frost shard staff.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Smith</soundWorking>
+    <workAmount>3600</workAmount>
+    <researchPrerequisite>TM_MagicScribing</researchPrerequisite>
+    <recipeUsers><li>TableMagicPrinter</li><li>TableArcaneForge</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_EA_CastScroll_Frost</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Frost</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>25</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>30</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_EA_CastScroll_Frost</li><li>TM_EA_Crystal_Frost</li><li>RawMagicyte</li><li>WoodLog</li></thingDefs></fixedIngredientFilter>
+    <products><TM_EA_SpellStaff_Frost>1</TM_EA_SpellStaff_Frost></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_EA_MakeScroll_Gale</defName>
+    <label>craft gale burst scroll</label>
+    <description>Craft a Gale Burst cast scroll using a Gale Aether Crystal (no learned spell required).</description>
+    <jobString>crafting gale burst scroll.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Tailor</effectWorking>
+    <soundWorking>Recipe_Tailor</soundWorking>
+    <workAmount>700</workAmount>
+    <researchPrerequisite>TM_MagicScribing</researchPrerequisite>
+    <recipeUsers><li>TableMagicPrinter</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Gale</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>8</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_EA_Crystal_Gale</li><li>Cloth</li></thingDefs></fixedIngredientFilter>
+    <products><TM_EA_CastScroll_Gale>1</TM_EA_CastScroll_Gale></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_EA_MakeStaff_Gale</defName>
+    <label>craft charged gale burst staff</label>
+    <description>Bind Gale Aether Crystals into a 10-charge Gale Burst staff.</description>
+    <jobString>crafting gale burst staff.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Smith</soundWorking>
+    <workAmount>3600</workAmount>
+    <researchPrerequisite>TM_MagicScribing</researchPrerequisite>
+    <recipeUsers><li>TableMagicPrinter</li><li>TableArcaneForge</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_EA_CastScroll_Gale</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Gale</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>25</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>30</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_EA_CastScroll_Gale</li><li>TM_EA_Crystal_Gale</li><li>RawMagicyte</li><li>WoodLog</li></thingDefs></fixedIngredientFilter>
+    <products><TM_EA_SpellStaff_Gale>1</TM_EA_SpellStaff_Gale></products>
+  </RecipeDef>
+
+  <!-- ========== Alternative Crystal Recipes for Existing RWoM Wands/Staves/Scrolls ========== -->
+  <RecipeDef>
+    <defName>TM_EA_AltFireWand</defName>
+    <label>craft Wand of Fire (pyro crystal)</label>
+    <description>Alternative Wand of Fire recipe using a Pyro Aether Crystal to reduce raw magicyte cost.</description>
+    <jobString>crafting Wand of Fire.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <workAmount>8000</workAmount>
+    <researchPrerequisite>TM_ArcaneCrafting</researchPrerequisite>
+    <recipeUsers><li>TableArcaneForge</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Fire</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>20</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_EA_Crystal_Fire</li><li>RawMagicyte</li><li>WoodLog</li></thingDefs></fixedIngredientFilter>
+    <products><TM_FireWand>1</TM_FireWand></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_EA_AltIceWand</defName>
+    <label>craft Wand of Ice (cryo crystal)</label>
+    <description>Alternative Wand of Ice recipe using a Cryo Aether Crystal to reduce raw magicyte cost.</description>
+    <jobString>crafting Wand of Ice.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <workAmount>8000</workAmount>
+    <researchPrerequisite>TM_ArcaneCrafting</researchPrerequisite>
+    <recipeUsers><li>TableArcaneForge</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Frost</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>20</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_EA_Crystal_Frost</li><li>RawMagicyte</li><li>WoodLog</li></thingDefs></fixedIngredientFilter>
+    <products><TM_IceWand>1</TM_IceWand></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_EA_AltLightningWand</defName>
+    <label>craft Wand of Lightning (storm crystal)</label>
+    <description>Alternative Wand of Lightning recipe using a Storm Aether Crystal to reduce raw magicyte cost.</description>
+    <jobString>crafting Wand of Lightning.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <workAmount>8000</workAmount>
+    <researchPrerequisite>TM_ArcaneCrafting</researchPrerequisite>
+    <recipeUsers><li>TableArcaneForge</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Lightning</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>20</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_EA_Crystal_Lightning</li><li>RawMagicyte</li><li>WoodLog</li></thingDefs></fixedIngredientFilter>
+    <products><TM_LightningWand>1</TM_LightningWand></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_EA_AltBlazingStaff</defName>
+    <label>craft Staff of Blazing Power (pyro crystals)</label>
+    <description>Alternative Staff of Blazing Power recipe using Pyro Aether Crystals.</description>
+    <jobString>crafting Staff of Blazing Power.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <workAmount>55000</workAmount>
+    <researchPrerequisite>TM_ArcaneCrafting</researchPrerequisite>
+    <recipeUsers><li>TableArcaneForge</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Fire</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>80</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>40</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>10</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_EA_Crystal_Fire</li><li>RawMagicyte</li><li>Steel</li><li>Gold</li></thingDefs></fixedIngredientFilter>
+    <products><TM_BlazingPowerStaff>1</TM_BlazingPowerStaff></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_EA_AltWinterStaff</defName>
+    <label>craft Winter's Reign (cryo crystals)</label>
+    <description>Alternative Winter's Reign recipe using Cryo Aether Crystals.</description>
+    <jobString>crafting Winter's Reign.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <workAmount>60000</workAmount>
+    <researchPrerequisite>TM_ArcaneCrafting</researchPrerequisite>
+    <recipeUsers><li>TableArcaneForge</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Frost</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>120</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>40</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>15</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_EA_Crystal_Frost</li><li>RawMagicyte</li><li>Steel</li><li>Gold</li></thingDefs></fixedIngredientFilter>
+    <products><TM_WinterStaff>1</TM_WinterStaff></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_EA_AltFireballScroll</defName>
+    <label>craft fireball scroll (pyro crystal)</label>
+    <description>Alternative Fireball cast scroll recipe using a Pyro Aether Crystal (no learned spell required).</description>
+    <jobString>crafting fireball scroll.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <workAmount>700</workAmount>
+    <researchPrerequisite>TM_MagicScribing</researchPrerequisite>
+    <recipeUsers><li>TableMagicPrinter</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Fire</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>8</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_EA_Crystal_Fire</li><li>Cloth</li></thingDefs></fixedIngredientFilter>
+    <products><TM_CastScroll_Fireball>1</TM_CastScroll_Fireball></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_EA_AltFireballStaff</defName>
+    <label>craft charged fireball staff (pyro crystals)</label>
+    <description>Alternative charged Fireball staff recipe using Pyro Aether Crystals.</description>
+    <jobString>crafting charged fireball staff.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <workAmount>3600</workAmount>
+    <researchPrerequisite>TM_MagicScribing</researchPrerequisite>
+    <recipeUsers><li>TableMagicPrinter</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_CastScroll_Fireball</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Fire</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>25</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>30</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_CastScroll_Fireball</li><li>TM_EA_Crystal_Fire</li><li>RawMagicyte</li><li>WoodLog</li></thingDefs></fixedIngredientFilter>
+    <products><TM_SpellStaff_Fireball>1</TM_SpellStaff_Fireball></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_EA_AltLightningScroll</defName>
+    <label>craft lightning scroll (storm crystal)</label>
+    <description>Alternative Lightning cast scroll recipe using a Storm Aether Crystal (no learned spell required).</description>
+    <jobString>crafting lightning scroll.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <workAmount>700</workAmount>
+    <researchPrerequisite>TM_MagicScribing</researchPrerequisite>
+    <recipeUsers><li>TableMagicPrinter</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Lightning</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>8</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_EA_Crystal_Lightning</li><li>Cloth</li></thingDefs></fixedIngredientFilter>
+    <products><TM_CastScroll_Lightning>1</TM_CastScroll_Lightning></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_EA_AltLightningStaff</defName>
+    <label>craft charged lightning staff (storm crystals)</label>
+    <description>Alternative charged Lightning staff recipe using Storm Aether Crystals.</description>
+    <jobString>crafting charged lightning staff.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <workAmount>3600</workAmount>
+    <researchPrerequisite>TM_MagicScribing</researchPrerequisite>
+    <recipeUsers><li>TableMagicPrinter</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_CastScroll_Lightning</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>TM_EA_Crystal_Lightning</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>25</count></li>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>30</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_CastScroll_Lightning</li><li>TM_EA_Crystal_Lightning</li><li>RawMagicyte</li><li>WoodLog</li></thingDefs></fixedIngredientFilter>
+    <products><TM_SpellStaff_Lightning>1</TM_SpellStaff_Lightning></products>
+  </RecipeDef>
+</Defs>

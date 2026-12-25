@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_FireAetherHD.label>пиро-эфир</TM_EA_FireAetherHD.label>
+  <TM_EA_FireAetherHD.description>Огненный эфир согревает тело и обостряет бой, но при перенасыщении обжигает.</TM_EA_FireAetherHD.description>
+  <TM_EA_FireAetherHD.stages.0.label>тёплый жар</TM_EA_FireAetherHD.stages.0.label>
+  <TM_EA_FireAetherHD.stages.1.label>обжигающее насыщение</TM_EA_FireAetherHD.stages.1.label>
+  <TM_EA_FrostAetherHD.label>крио-эфир</TM_EA_FrostAetherHD.label>
+  <TM_EA_FrostAetherHD.description>Холодный эфир защищает от жары и замедляет порчу еды, но при перенасыщении сковывает.</TM_EA_FrostAetherHD.description>
+  <TM_EA_FrostAetherHD.stages.0.label>свежий холод</TM_EA_FrostAetherHD.stages.0.label>
+  <TM_EA_FrostAetherHD.stages.1.label>ледяное насыщение</TM_EA_FrostAetherHD.stages.1.label>
+  <TM_EA_LightningAetherHD.label>грозовой эфир</TM_EA_LightningAetherHD.label>
+  <TM_EA_LightningAetherHD.description>Статический заряд ускоряет движения и работу, но при перенасыщении бьёт по концентрации.</TM_EA_LightningAetherHD.description>
+  <TM_EA_LightningAetherHD.stages.0.label>статический заряд</TM_EA_LightningAetherHD.stages.0.label>
+  <TM_EA_LightningAetherHD.stages.1.label>дуговая перегрузка</TM_EA_LightningAetherHD.stages.1.label>
+  <TM_EA_GaleAetherHD.label>ветровой эфир</TM_EA_GaleAetherHD.label>
+  <TM_EA_GaleAetherHD.description>Попутный эфирный поток ускоряет бег и рассеивает пары, слегка мешая прицеливанию на пике.</TM_EA_GaleAetherHD.description>
+  <TM_EA_GaleAetherHD.stages.0.label>попутный ветер</TM_EA_GaleAetherHD.stages.0.label>
+  <TM_EA_GaleAetherHD.stages.1.label>шквальный ветер</TM_EA_GaleAetherHD.stages.1.label>
+</LanguageData>
