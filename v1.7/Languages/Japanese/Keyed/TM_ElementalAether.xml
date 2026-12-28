@@ -7,7 +7,7 @@
   <TM_EA_None>なし</TM_EA_None>
   <TM_EA_CrystInfuseOn>元素付与: 自動</TM_EA_CrystInfuseOn>
   <TM_EA_CrystPureOnly>元素付与: 純粋のみ</TM_EA_CrystPureOnly>
-  <TM_EA_CrystInfuseDesc>「自動」有効時、強い元素エーテルの溜まり（25%以上）の中で完了した純粋マナの生成分は、純粋マナ結晶の代わりに炎・氷・雷・風の各結晶へと変質します。</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInfuseDesc>「自動」時、接続されたエーテルポンプから元素エーテルを直接受け取り、強い元素ポケット（25%+）で完了する純粋バッチも変換します。</TM_EA_CrystInfuseDesc>
   <TM_EA_CrystInspectReady>元素エーテル: {0}（{1}%）— 次の純粋結晶に変質付与</TM_EA_CrystInspectReady>
   <TM_EA_CrystInspectLow>元素エーテル: {0}（{1}%）— 25%のしきい値未満</TM_EA_CrystInspectLow>
   <TM_EA_CrystInspectPureOnly>元素エーテル: {0}（{1}%）— 純粋のみモード</TM_EA_CrystInspectPureOnly>
@@ -29,4 +29,19 @@
   <TM_EA_Set_EmitMult>放出率倍率: x{0}</TM_EA_Set_EmitMult>
   <TM_EA_Set_Opacity>オーバーレイ不透明度: {0}%</TM_EA_Set_Opacity>
   <TM_EA_Set_Reset>初期値にリセット</TM_EA_Set_Reset>
+  <TM_EA_PumpAuto>自動</TM_EA_PumpAuto>
+  <TM_EA_PumpOff>オフ</TM_EA_PumpOff>
+  <TM_EA_PumpFilterBtn>元素: {0}</TM_EA_PumpFilterBtn>
+  <TM_EA_PumpFilterDesc>周囲から吸引して導管で結晶器（直接結晶化）および開放された排出口（屋外換気や別室への移送）へ送る元素エーテルを選択します。</TM_EA_PumpFilterDesc>
+  <TM_EA_PumpInspectOff>元素吸引 [{0}]: 無効</TM_EA_PumpInspectOff>
+  <TM_EA_PumpInspectIdle>元素吸引 [{0}]: 周囲に元素ポケットなし</TM_EA_PumpInspectIdle>
+  <TM_EA_PumpInspectReady>元素吸引 [{0}]: {1} 検出（結晶器または開放排出口を接続）</TM_EA_PumpInspectReady>
+  <TM_EA_PumpInspectActive>元素吸引 [{0}]: {1} ({2}/秒) → 結晶器 {3} / 排出口 {4}</TM_EA_PumpInspectActive>
+  <TM_EA_CrystBufferLine>元素チャンバー: {0} {1}% ({2} / {3})</TM_EA_CrystBufferLine>
+  <TM_EA_OutletFilterBtn>元素: {0}</TM_EA_OutletFilterBtn>
+  <TM_EA_OutletFilterDesc>この排出口から放出できる元素エーテル（炎/氷/嵐/風）を選択します。メインフィルタが「純粋マナのみ」の時は自動遮断されます。</TM_EA_OutletFilterDesc>
+  <TM_EA_OutletInspectOff>元素排出 [{0}]: 無効</TM_EA_OutletInspectOff>
+  <TM_EA_OutletInspectBlockedPure>元素排出 [{0}]: 遮断中（純粋マナのみ）</TM_EA_OutletInspectBlockedPure>
+  <TM_EA_OutletInspectCap>元素排出 [{0}]: 室内上限 {1}%</TM_EA_OutletInspectCap>
+  <TM_EA_OutletInspectActive>元素排出 [{0}]: 待機中</TM_EA_OutletInspectActive>
 </LanguageData>

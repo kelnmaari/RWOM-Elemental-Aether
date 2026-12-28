@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Impurity_Fire.label>パイロ・エーテル</TM_EA_Impurity_Fire.label>
+  <TM_EA_Impurity_Fire.description>炎や焚き火、40°C以上の部屋から放出される火の元素エーテル。クライオ・エーテルと接触すると蒸気となって対消し、エーテル結晶器でパイロ結晶になります。</TM_EA_Impurity_Fire.description>
+  <TM_EA_Impurity_Frost.label>クライオ・エーテル</TM_EA_Impurity_Frost.label>
+  <TM_EA_Impurity_Frost.description>冷凍室（-5°C以下）や吹雪の中で凝縮する氷の元素エーテル。食料の腐敗を遅らせ、パイロ・エーテルと対消し、クライオ結晶になります。</TM_EA_Impurity_Frost.description>
+  <TM_EA_Impurity_Lightning.label>ストーム・エーテル</TM_EA_Impurity_Lightning.label>
+  <TM_EA_Impurity_Lightning.description>落雷や魔導避雷針から生じる静電気のエーテル。反射速度を高め、ストーム結晶になります。</TM_EA_Impurity_Lightning.description>
+  <TM_EA_Impurity_Gale.label>ゲイル・エーテル</TM_EA_Impurity_Gale.label>
+  <TM_EA_Impurity_Gale.description>屋外の強風で集まる風の元素エーテル。瘴気を拡散させ、移動速度を高め、ゲイル結晶になります。</TM_EA_Impurity_Gale.description>
+</LanguageData>

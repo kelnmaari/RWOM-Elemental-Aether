@@ -7,7 +7,7 @@
   <TM_EA_None>Nenhum</TM_EA_None>
   <TM_EA_CrystInfuseOn>Elemental: Automático</TM_EA_CrystInfuseOn>
   <TM_EA_CrystPureOnly>Elemental: Apenas puro</TM_EA_CrystPureOnly>
-  <TM_EA_CrystInfuseDesc>Quando Automático está ativado, lotes de Mana Puro concluídos dentro de um bolsão forte de éter elemental (25%+) são infundidos em um Cristal Piro, Crio, Tempestade ou Vendaval em vez de um Cristal de Mana Puro.</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInfuseDesc>No modo Auto, este cristalizador aceita Éter Elemental diretamente das bombas conectadas e também infunde lotes puros concluídos em bolsões fortes (25%+).</TM_EA_CrystInfuseDesc>
   <TM_EA_CrystInspectReady>Éter elemental: {0} ({1}%) — o próximo cristal puro será infundido</TM_EA_CrystInspectReady>
   <TM_EA_CrystInspectLow>Éter elemental: {0} ({1}%) — abaixo do limite de 25%</TM_EA_CrystInspectLow>
   <TM_EA_CrystInspectPureOnly>Éter elemental: {0} ({1}%) — modo apenas puro</TM_EA_CrystInspectPureOnly>
@@ -29,4 +29,19 @@
   <TM_EA_Set_EmitMult>Multiplicador da taxa de emissão: x{0}</TM_EA_Set_EmitMult>
   <TM_EA_Set_Opacity>Opacidade da sobreposição: {0}%</TM_EA_Set_Opacity>
   <TM_EA_Set_Reset>Restaurar padrões</TM_EA_Set_Reset>
+  <TM_EA_PumpAuto>Auto</TM_EA_PumpAuto>
+  <TM_EA_PumpOff>Desl.</TM_EA_PumpOff>
+  <TM_EA_PumpFilterBtn>Elemental: {0}</TM_EA_PumpFilterBtn>
+  <TM_EA_PumpFilterDesc>Escolha qual Éter Elemental (Piro / Crio / Tempestade / Vendaval) esta bomba extrai e envia pelos dutos para Cristalizadores (criação direta) e Saídas abertas (exaustão externa ou transferência entre salas).</TM_EA_PumpFilterDesc>
+  <TM_EA_PumpInspectOff>Extração elemental [{0}]: desativada</TM_EA_PumpInspectOff>
+  <TM_EA_PumpInspectIdle>Extração elemental [{0}]: sem bolsão próximo</TM_EA_PumpInspectIdle>
+  <TM_EA_PumpInspectReady>Extração elemental [{0}]: {1} detectado (conecte Cristalizador ou Saída aberta)</TM_EA_PumpInspectReady>
+  <TM_EA_PumpInspectActive>Extração elemental [{0}]: {1} ({2}/s) → {3} crist., {4} saída</TM_EA_PumpInspectActive>
+  <TM_EA_CrystBufferLine>Câmara elemental: {0} {1}% ({2} / {3})</TM_EA_CrystBufferLine>
+  <TM_EA_OutletFilterBtn>Elemento: {0}</TM_EA_OutletFilterBtn>
+  <TM_EA_OutletFilterDesc>Escolha qual Éter Elemental (Piro / Crio / Tempestade / Vendaval) esta saída pode liberar. Bloqueado automaticamente quando o filtro principal é «Apenas mana pura».</TM_EA_OutletFilterDesc>
+  <TM_EA_OutletInspectOff>Saída elemental [{0}]: desativada</TM_EA_OutletInspectOff>
+  <TM_EA_OutletInspectBlockedPure>Saída elemental [{0}]: bloqueada (Apenas mana pura)</TM_EA_OutletInspectBlockedPure>
+  <TM_EA_OutletInspectCap>Saída elemental [{0}]: limite interno {1}%</TM_EA_OutletInspectCap>
+  <TM_EA_OutletInspectActive>Saída elemental [{0}]: pronta</TM_EA_OutletInspectActive>
 </LanguageData>

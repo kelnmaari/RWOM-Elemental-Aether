@@ -7,7 +7,7 @@
   <TM_EA_None>Yok</TM_EA_None>
   <TM_EA_CrystInfuseOn>Elementel: Otomatik</TM_EA_CrystInfuseOn>
   <TM_EA_CrystPureOnly>Elementel: Yalnızca saf</TM_EA_CrystPureOnly>
-  <TM_EA_CrystInfuseDesc>Otomatik etkinken, güçlü bir elementel Eter cebinin (%25+) içinde tamamlanan Saf Mana partileri bir Saf Mana Kristali yerine Piro, Kriyo, Fırtına veya Rüzgâr Kristaline dönüşür.</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInfuseDesc>Otomatik açıkken bu kristalleştirici bağlı Eter Pompalarından doğrudan Elementel Eter kabul eder ve güçlü ceplerde (%25+) tamamlanan saf partileri de dönüştürür.</TM_EA_CrystInfuseDesc>
   <TM_EA_CrystInspectReady>Elementel Eter: {0} (%{1}) — sonraki saf kristal aşılanacak</TM_EA_CrystInspectReady>
   <TM_EA_CrystInspectLow>Elementel Eter: {0} (%{1}) — %25 eşiğinin altında</TM_EA_CrystInspectLow>
   <TM_EA_CrystInspectPureOnly>Elementel Eter: {0} (%{1}) — yalnızca saf modu</TM_EA_CrystInspectPureOnly>
@@ -29,4 +29,19 @@
   <TM_EA_Set_EmitMult>Yayılım hızı çarpanı: x{0}</TM_EA_Set_EmitMult>
   <TM_EA_Set_Opacity>Katman saydamlığı: %{0}</TM_EA_Set_Opacity>
   <TM_EA_Set_Reset>Varsayılanlara sıfırla</TM_EA_Set_Reset>
+  <TM_EA_PumpAuto>Oto</TM_EA_PumpAuto>
+  <TM_EA_PumpOff>Kapalı</TM_EA_PumpOff>
+  <TM_EA_PumpFilterBtn>Element: {0}</TM_EA_PumpFilterBtn>
+  <TM_EA_PumpFilterDesc>Bu pompanın çevreden çekip borularla Kristalleştiricilere (doğrudan kristal üretimi) ve açık Çıkışlara (dışarı tahliye veya başka odaya aktarım) göndereceği Elementel Eteri seçin.</TM_EA_PumpFilterDesc>
+  <TM_EA_PumpInspectOff>Element çekimi [{0}]: devre dışı</TM_EA_PumpInspectOff>
+  <TM_EA_PumpInspectIdle>Element çekimi [{0}]: yakında cep yok</TM_EA_PumpInspectIdle>
+  <TM_EA_PumpInspectReady>Element çekimi [{0}]: {1} algılandı (Kristalleştirici veya açık Çıkış bağlayın)</TM_EA_PumpInspectReady>
+  <TM_EA_PumpInspectActive>Element çekimi [{0}]: {1} ({2}/sn) → {3} krist., {4} çıkış</TM_EA_PumpInspectActive>
+  <TM_EA_CrystBufferLine>Element haznesi: {0} %{1} ({2} / {3})</TM_EA_CrystBufferLine>
+  <TM_EA_OutletFilterBtn>Element: {0}</TM_EA_OutletFilterBtn>
+  <TM_EA_OutletFilterDesc>Bu çıkışın salabileceği Elementel Eteri (Pyro / Cryo / Storm / Gale) seçin. Ana filtre «Yalnızca saf mana» olduğunda otomatik engellenir.</TM_EA_OutletFilterDesc>
+  <TM_EA_OutletInspectOff>Element çıkışı [{0}]: devre dışı</TM_EA_OutletInspectOff>
+  <TM_EA_OutletInspectBlockedPure>Element çıkışı [{0}]: engellendi (Yalnızca saf mana)</TM_EA_OutletInspectBlockedPure>
+  <TM_EA_OutletInspectCap>Element çıkışı [{0}]: iç mekan sınırı %{1}</TM_EA_OutletInspectCap>
+  <TM_EA_OutletInspectActive>Element çıkışı [{0}]: hazır</TM_EA_OutletInspectActive>
 </LanguageData>

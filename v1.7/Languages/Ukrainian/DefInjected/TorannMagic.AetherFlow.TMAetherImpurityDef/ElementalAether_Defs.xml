@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Impurity_Fire.label>піро-ефір</TM_EA_Impurity_Fire.label>
+  <TM_EA_Impurity_Fire.description>Вогняний стихійний ефір від відкритого полум’я, вогнищ і кімнат гарячіших за 40°C. Анігілює з кріо-ефіром у пару та конденсується в кристали піро-ефіру.</TM_EA_Impurity_Fire.description>
+  <TM_EA_Impurity_Frost.label>кріо-ефір</TM_EA_Impurity_Frost.label>
+  <TM_EA_Impurity_Frost.description>Крижаний стихійний ефір із морозильних кімнат (−5°C і нижче) та зимових хуртовин. Сповільнює псування їжі, анігілює з піро-ефіром і конденсується в кристали кріо-ефіру.</TM_EA_Impurity_Frost.description>
+  <TM_EA_Impurity_Lightning.label>грозовий ефір</TM_EA_Impurity_Lightning.label>
+  <TM_EA_Impurity_Lightning.description>Наелектризований ефір від ударів блискавок і чарівних громовідводів. Прискорює реакцію та конденсується в кристали грозового ефіру.</TM_EA_Impurity_Lightning.description>
+  <TM_EA_Impurity_Gale.label>вітровий ефір</TM_EA_Impurity_Gale.label>
+  <TM_EA_Impurity_Gale.description>Рухливий вітровий ефір із сильних поривів просто неба. Розсіює міазму, прискорює пішаків і конденсується в кристали вітрового ефіру.</TM_EA_Impurity_Gale.description>
+</LanguageData>

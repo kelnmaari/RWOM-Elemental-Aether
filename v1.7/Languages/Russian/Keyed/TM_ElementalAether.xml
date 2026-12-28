@@ -7,7 +7,7 @@
   <TM_EA_None>Нет</TM_EA_None>
   <TM_EA_CrystInfuseOn>Стихия: Авто</TM_EA_CrystInfuseOn>
   <TM_EA_CrystPureOnly>Стихия: Только чистый</TM_EA_CrystPureOnly>
-  <TM_EA_CrystInfuseDesc>В режиме «Авто» партия чистого эфира, завершённая в сильном кармане стихийного эфира (25%+), преобразуется в Пиро-, Крио-, Грозовой или Ветровой кристалл вместо обычного чистого кристалла.</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInfuseDesc>В режиме «Авто» кристаллизатор принимает стихийный эфир напрямую по трубам от помп эфира, а также насыщает завершающиеся чистые партии в плотном кармане (25%+).</TM_EA_CrystInfuseDesc>
   <TM_EA_CrystInspectReady>Стихийный эфир: {0} ({1}%) — следующий чистый кристалл будет заряжен</TM_EA_CrystInspectReady>
   <TM_EA_CrystInspectLow>Стихийный эфир: {0} ({1}%) — ниже порога 25%</TM_EA_CrystInspectLow>
   <TM_EA_CrystInspectPureOnly>Стихийный эфир: {0} ({1}%) — режим «Только чистый»</TM_EA_CrystInspectPureOnly>
@@ -29,4 +29,19 @@
   <TM_EA_Set_EmitMult>Множитель накопления эфира: x{0}</TM_EA_Set_EmitMult>
   <TM_EA_Set_Opacity>Непрозрачность оверлея: {0}%</TM_EA_Set_Opacity>
   <TM_EA_Set_Reset>Сбросить по умолчанию</TM_EA_Set_Reset>
+  <TM_EA_PumpAuto>Авто</TM_EA_PumpAuto>
+  <TM_EA_PumpOff>Выкл</TM_EA_PumpOff>
+  <TM_EA_PumpFilterBtn>Стихия: {0}</TM_EA_PumpFilterBtn>
+  <TM_EA_PumpFilterDesc>Выберите, какой стихийный эфир (Пиро / Крио / Буря / Ветер) помпа вытягивает из соседних клеток и гонит по эфирным трубам в Кристаллизаторы (прямой крафт кристаллов) и открытые Выходы (вытяжка наружу или перекачка в другую комнату).</TM_EA_PumpFilterDesc>
+  <TM_EA_PumpInspectOff>Вытяжка стихии [{0}]: выключена</TM_EA_PumpInspectOff>
+  <TM_EA_PumpInspectIdle>Вытяжка стихии [{0}]: рядом нет стихийного кармана</TM_EA_PumpInspectIdle>
+  <TM_EA_PumpInspectReady>Вытяжка стихии [{0}]: найден {1} (подключите Кристаллизатор или открытый Выход)</TM_EA_PumpInspectReady>
+  <TM_EA_PumpInspectActive>Вытяжка стихии [{0}]: {1} ({2}/с) → крист.: {3}, вых.: {4}</TM_EA_PumpInspectActive>
+  <TM_EA_CrystBufferLine>Камера стихии: {0} {1}% ({2} / {3})</TM_EA_CrystBufferLine>
+  <TM_EA_OutletFilterBtn>Стихия: {0}</TM_EA_OutletFilterBtn>
+  <TM_EA_OutletFilterDesc>Выберите, какой стихийный эфир (Пиро / Крио / Буря / Ветер) может выпускать этот выход. Автоматически блокируется при выборе «Только чистая мана» на основном фильтре выхода.</TM_EA_OutletFilterDesc>
+  <TM_EA_OutletInspectOff>Выпуск стихии [{0}]: выключен</TM_EA_OutletInspectOff>
+  <TM_EA_OutletInspectBlockedPure>Выпуск стихии [{0}]: заблокирован (Только чистая мана)</TM_EA_OutletInspectBlockedPure>
+  <TM_EA_OutletInspectCap>Выпуск стихии [{0}]: лимит в комнате {1}%</TM_EA_OutletInspectCap>
+  <TM_EA_OutletInspectActive>Выпуск стихии [{0}]: готов</TM_EA_OutletInspectActive>
 </LanguageData>

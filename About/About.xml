@@ -6,7 +6,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.7.2.1</modVersion>
+  <modVersion>1.7.2.2</modVersion>
   <url>https://github.com/kelnmaari/RWOM-Elemental-Aether</url>
   <modDependencies>
     <li>
@@ -34,5 +34,5 @@
 [*][b]Crystal Crafting, Scrolls &amp; Staves[/b]: alternative recipes for RWoM's Fire/Ice/Lightning wands, staves, and spell items using elemental crystals, plus brand-new [b]Frost Shard[/b] and [b]Gale Burst[/b] cast scrolls and charged staves.
 [*][b]Compact Overlay[/b]: toggleable bottom-right overlay button with color-coded cells and live mouseover percentages.
 [/list]
-Languages: English, Russian.</description>
+Languages: Chinese (Simplified), English, Japanese, Portuguese, Portuguese (Brazilian), Russian, Spanish, Turkish, Ukrainian.</description>
 </ModMetaData>

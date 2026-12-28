@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Impurity_Fire.label>пиро-эфир</TM_EA_Impurity_Fire.label>
+  <TM_EA_Impurity_Fire.description>Огненный стихийный эфир от открытого пламени, очагов и помещений горячее 40°C. Аннигилирует с крио-эфиром в пар и конденсируется в кристаллы пиро-эфира.</TM_EA_Impurity_Fire.description>
+  <TM_EA_Impurity_Frost.label>крио-эфир</TM_EA_Impurity_Frost.label>
+  <TM_EA_Impurity_Frost.description>Ледяной стихийный эфир из морозильных комнат (−5°C и ниже) и зимних метелей. Замедляет порчу еды, аннигилирует с пиро-эфиром и конденсируется в кристаллы крио-эфира.</TM_EA_Impurity_Frost.description>
+  <TM_EA_Impurity_Lightning.label>грозовой эфир</TM_EA_Impurity_Lightning.label>
+  <TM_EA_Impurity_Lightning.description>Наэлектризованный эфир от ударов молний и чародейских громоотводов. Ускоряет реакцию и конденсируется в кристаллы грозового эфира.</TM_EA_Impurity_Lightning.description>
+  <TM_EA_Impurity_Gale.label>ветровой эфир</TM_EA_Impurity_Gale.label>
+  <TM_EA_Impurity_Gale.description>Подвижный ветровой эфир из сильных порывов под открытым небом. Рассеивает миазму, ускоряет пешек и конденсируется в кристаллы ветрового эфира.</TM_EA_Impurity_Gale.description>
+</LanguageData>

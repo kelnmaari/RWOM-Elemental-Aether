@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Impurity_Fire.label>piro eteri</TM_EA_Impurity_Fire.label>
+  <TM_EA_Impurity_Fire.description>Açık alevlerden, ocaklardan ve 40°C üzerindeki odalardan yayılan ateş elementi eteri. Kriyo eteriyle temas edince buhara dönüşerek yok olur ve Eter Kristalleştiricide Piro Eter Kristaline dönüşür.</TM_EA_Impurity_Fire.description>
+  <TM_EA_Impurity_Frost.label>kriyo eteri</TM_EA_Impurity_Frost.label>
+  <TM_EA_Impurity_Frost.description>Soğutucularda (-5°C ve altı) ve kar fırtınalarında yoğunlaşan buz elementi eteri. Yiyeceklerin bozulmasını yavaşlatır, piro eteriyle nötrleşir ve Kriyo Eter Kristaline dönüşür.</TM_EA_Impurity_Frost.description>
+  <TM_EA_Impurity_Lightning.label>fırtına eteri</TM_EA_Impurity_Lightning.label>
+  <TM_EA_Impurity_Lightning.description>Yıldırım düşmeleri ve arkane paratonerlerden yayılan statik eter. Refleksleri hızlandırır ve Fırtına Eter Kristaline dönüşür.</TM_EA_Impurity_Lightning.description>
+  <TM_EA_Impurity_Gale.label>rüzgâr eteri</TM_EA_Impurity_Gale.label>
+  <TM_EA_Impurity_Gale.description>Açık havadaki güçlü esintilerde toplanan rüzgâr elementi eteri. Miazmayı dağıtır, hareketi hızlandırır ve Rüzgâr Eter Kristaline dönüşür.</TM_EA_Impurity_Gale.description>
+</LanguageData>

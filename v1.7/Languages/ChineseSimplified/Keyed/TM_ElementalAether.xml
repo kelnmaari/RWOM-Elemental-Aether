@@ -7,7 +7,7 @@
   <TM_EA_None>无</TM_EA_None>
   <TM_EA_CrystInfuseOn>元素注能：自动</TM_EA_CrystInfuseOn>
   <TM_EA_CrystPureOnly>元素注能：仅纯净</TM_EA_CrystPureOnly>
-  <TM_EA_CrystInfuseDesc>启用“自动”后，在浓厚的元素以太区域（25%+）内完成的纯净魔力批次将凝聚为烈焰、冰霜、雷霆或疾风水晶，而非纯净魔力水晶。</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInfuseDesc>启用“自动”时，结晶器会直接从连接的以太泵接收元素以太，并会在强元素口袋（25%+）中转化完成的纯净批次。</TM_EA_CrystInfuseDesc>
   <TM_EA_CrystInspectReady>元素以太：{0}（{1}%）——下一枚纯净水晶将会注能</TM_EA_CrystInspectReady>
   <TM_EA_CrystInspectLow>元素以太：{0}（{1}%）——低于 25% 阈值</TM_EA_CrystInspectLow>
   <TM_EA_CrystInspectPureOnly>元素以太：{0}（{1}%）——仅纯净模式</TM_EA_CrystInspectPureOnly>
@@ -29,4 +29,19 @@
   <TM_EA_Set_EmitMult>释放速率倍率：x{0}</TM_EA_Set_EmitMult>
   <TM_EA_Set_Opacity>叠加层不透明度：{0}%</TM_EA_Set_Opacity>
   <TM_EA_Set_Reset>重置为默认值</TM_EA_Set_Reset>
+  <TM_EA_PumpAuto>自动</TM_EA_PumpAuto>
+  <TM_EA_PumpOff>关闭</TM_EA_PumpOff>
+  <TM_EA_PumpFilterBtn>元素：{0}</TM_EA_PumpFilterBtn>
+  <TM_EA_PumpFilterDesc>选择此泵从周围格抽取并通过以太管道送往结晶器（直接凝结晶体）和开启的出口（室外排风或转移至其他房间）的元素以太（烈焰/寒霜/风暴/狂风）。</TM_EA_PumpFilterDesc>
+  <TM_EA_PumpInspectOff>元素抽取 [{0}]：已关闭</TM_EA_PumpInspectOff>
+  <TM_EA_PumpInspectIdle>元素抽取 [{0}]：附近无元素以太</TM_EA_PumpInspectIdle>
+  <TM_EA_PumpInspectReady>元素抽取 [{0}]：检测到 {1}（请连接结晶器或开启的出口）</TM_EA_PumpInspectReady>
+  <TM_EA_PumpInspectActive>元素抽取 [{0}]：{1}（{2}/秒）→ 结晶器：{3}，出口：{4}</TM_EA_PumpInspectActive>
+  <TM_EA_CrystBufferLine>元素腔室：{0} {1}%（{2} / {3}）</TM_EA_CrystBufferLine>
+  <TM_EA_OutletFilterBtn>元素：{0}</TM_EA_OutletFilterBtn>
+  <TM_EA_OutletFilterDesc>选择此出口允许释放的元素以太（烈焰/寒霜/风暴/狂风）。当主过滤器设为“仅纯净魔力”时自动拦截。</TM_EA_OutletFilterDesc>
+  <TM_EA_OutletInspectOff>元素排放 [{0}]：已关闭</TM_EA_OutletInspectOff>
+  <TM_EA_OutletInspectBlockedPure>元素排放 [{0}]：已拦截（仅纯净魔力）</TM_EA_OutletInspectBlockedPure>
+  <TM_EA_OutletInspectCap>元素排放 [{0}]：室内上限 {1}%</TM_EA_OutletInspectCap>
+  <TM_EA_OutletInspectActive>元素排放 [{0}]：就绪</TM_EA_OutletInspectActive>
 </LanguageData>

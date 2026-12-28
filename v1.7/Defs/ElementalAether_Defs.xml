@@ -1,5 +1,79 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+  <!-- ========== 4 Native AetherFlow Elemental Impurity Channels (slots 4..7) ========== -->
+  <TorannMagic.AetherFlow.TMAetherImpurityDef>
+    <defName>TM_EA_Impurity_Fire</defName>
+    <label>pyro aether</label>
+    <description>Fiery elemental aether radiated by open flames, hearths, and rooms above 40C. Annihilates Cryo Aether into steam on contact and condenses into Pyro Aether Crystals in the Aether Crystallizer.</description>
+    <slotIndex>4</slotIndex>
+    <crystalDefName>TM_EA_Crystal_Fire</crystalDefName>
+    <overlayColor>(1.00, 0.42, 0.14, 0.68)</overlayColor>
+    <streamlineColor>(1.00, 0.62, 0.28, 0.92)</streamlineColor>
+    <hasColorblindColors>true</hasColorblindColors>
+    <colorblindOverlayColor>(0.96, 0.50, 0.08, 0.72)</colorblindOverlayColor>
+    <colorblindStreamlineColor>(1.00, 0.68, 0.24, 0.95)</colorblindStreamlineColor>
+    <annihilatesWithDefName>TM_EA_Impurity_Frost</annihilatesWithDefName>
+    <annihilationRate>0.48</annihilationRate>
+    <decayPerStep>0.0056</decayPerStep>
+    <indoorDecayScale>1.0</indoorDecayScale>
+    <harmfulFilterable>true</harmfulFilterable>
+    <livingExposureHediff>TM_EA_FireAetherHD</livingExposureHediff>
+  </TorannMagic.AetherFlow.TMAetherImpurityDef>
+
+  <TorannMagic.AetherFlow.TMAetherImpurityDef>
+    <defName>TM_EA_Impurity_Frost</defName>
+    <label>cryo aether</label>
+    <description>Frigid elemental aether condensed inside freezers (-5C or below) and subzero blizzards. Slows food spoilage, annihilates Pyro Aether into steam, and condenses into Cryo Aether Crystals in the Aether Crystallizer.</description>
+    <slotIndex>5</slotIndex>
+    <crystalDefName>TM_EA_Crystal_Frost</crystalDefName>
+    <overlayColor>(0.32, 0.85, 1.00, 0.68)</overlayColor>
+    <streamlineColor>(0.58, 0.94, 1.00, 0.92)</streamlineColor>
+    <hasColorblindColors>true</hasColorblindColors>
+    <colorblindOverlayColor>(0.34, 0.74, 0.96, 0.72)</colorblindOverlayColor>
+    <colorblindStreamlineColor>(0.64, 0.90, 1.00, 0.95)</colorblindStreamlineColor>
+    <annihilatesWithDefName>TM_EA_Impurity_Fire</annihilatesWithDefName>
+    <annihilationRate>0.48</annihilationRate>
+    <decayPerStep>0.0069</decayPerStep>
+    <indoorDecayScale>1.0</indoorDecayScale>
+    <harmfulFilterable>true</harmfulFilterable>
+    <livingExposureHediff>TM_EA_FrostAetherHD</livingExposureHediff>
+  </TorannMagic.AetherFlow.TMAetherImpurityDef>
+
+  <TorannMagic.AetherFlow.TMAetherImpurityDef>
+    <defName>TM_EA_Impurity_Lightning</defName>
+    <label>storm aether</label>
+    <description>Crackling static aether released by lightning strikes and arcane lightning rods. Quickens reflexes and condenses into Storm Aether Crystals in the Aether Crystallizer.</description>
+    <slotIndex>6</slotIndex>
+    <crystalDefName>TM_EA_Crystal_Lightning</crystalDefName>
+    <overlayColor>(0.72, 0.56, 1.00, 0.68)</overlayColor>
+    <streamlineColor>(0.90, 0.80, 1.00, 0.94)</streamlineColor>
+    <hasColorblindColors>true</hasColorblindColors>
+    <colorblindOverlayColor>(0.92, 0.84, 0.22, 0.72)</colorblindOverlayColor>
+    <colorblindStreamlineColor>(1.00, 0.94, 0.48, 0.95)</colorblindStreamlineColor>
+    <decayPerStep>0.0044</decayPerStep>
+    <indoorDecayScale>1.0</indoorDecayScale>
+    <harmfulFilterable>true</harmfulFilterable>
+    <volatileOverload>true</volatileOverload>
+    <livingExposureHediff>TM_EA_LightningAetherHD</livingExposureHediff>
+  </TorannMagic.AetherFlow.TMAetherImpurityDef>
+
+  <TorannMagic.AetherFlow.TMAetherImpurityDef>
+    <defName>TM_EA_Impurity_Gale</defName>
+    <label>gale aether</label>
+    <description>Swift wind aether gathered in strong gusts outdoors. Helps disperse ambient miasma, quickens movement, and condenses into Gale Aether Crystals in the Aether Crystallizer.</description>
+    <slotIndex>7</slotIndex>
+    <crystalDefName>TM_EA_Crystal_Gale</crystalDefName>
+    <overlayColor>(0.58, 0.96, 0.84, 0.62)</overlayColor>
+    <streamlineColor>(0.80, 1.00, 0.92, 0.90)</streamlineColor>
+    <hasColorblindColors>true</hasColorblindColors>
+    <colorblindOverlayColor>(0.76, 0.92, 0.96, 0.68)</colorblindOverlayColor>
+    <colorblindStreamlineColor>(0.90, 0.98, 1.00, 0.95)</colorblindStreamlineColor>
+    <decayPerStep>0.0056</decayPerStep>
+    <indoorDecayScale>1.0</indoorDecayScale>
+    <harmfulFilterable>true</harmfulFilterable>
+    <livingExposureHediff>TM_EA_GaleAetherHD</livingExposureHediff>
+  </TorannMagic.AetherFlow.TMAetherImpurityDef>
+
   <!-- ========== 4 Elemental Mana Crystals ========== -->
   <ThingDef Name="TM_EA_CrystalBase" Abstract="True">
     <thingClass>ThingWithComps</thingClass>

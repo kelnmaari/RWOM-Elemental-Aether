@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Impurity_Fire.label>éter piro</TM_EA_Impurity_Fire.label>
+  <TM_EA_Impurity_Fire.description>Éter elemental ígneo irradiado por chamas abertas, fogueiras e salas acima de 40°C. Aniquila-se com éter crio formando vapor e condensa-se em cristais de éter piro.</TM_EA_Impurity_Fire.description>
+  <TM_EA_Impurity_Frost.label>éter crio</TM_EA_Impurity_Frost.label>
+  <TM_EA_Impurity_Frost.description>Éter elemental gélido condensado em câmaras frias (-5°C ou menos) e nevascas. Abranda a deterioração da comida, aniquila-se com éter piro e condensa-se em cristais de éter crio.</TM_EA_Impurity_Frost.description>
+  <TM_EA_Impurity_Lightning.label>éter de tempestade</TM_EA_Impurity_Lightning.label>
+  <TM_EA_Impurity_Lightning.description>Éter estático libertado por relâmpagos e para-raios arcanos. Acelera os reflexos e condensa-se em cristais de éter de tempestade.</TM_EA_Impurity_Lightning.description>
+  <TM_EA_Impurity_Gale.label>éter de vendaval</TM_EA_Impurity_Gale.label>
+  <TM_EA_Impurity_Gale.description>Éter elemental de vento reunido em rajadas fortes ao ar livre. Dispersa o miasma, acelera o movimento e condensa-se em cristais de éter de vendaval.</TM_EA_Impurity_Gale.description>
+</LanguageData>

@@ -7,7 +7,7 @@
   <TM_EA_None>None</TM_EA_None>
   <TM_EA_CrystInfuseOn>Elemental: Auto</TM_EA_CrystInfuseOn>
   <TM_EA_CrystPureOnly>Elemental: Pure only</TM_EA_CrystPureOnly>
-  <TM_EA_CrystInfuseDesc>When Auto is enabled, Pure Mana batches finished inside a strong elemental aether pocket (25%+) infuse into a Pyro, Cryo, Storm, or Gale Crystal instead of a Pure Mana Crystal.</TM_EA_CrystInfuseDesc>
+  <TM_EA_CrystInfuseDesc>When Auto is enabled, this crystallizer accepts Elemental Aether directly from connected Aether Pumps and also infuses finished Pure Mana batches inside strong elemental pockets (25%+).</TM_EA_CrystInfuseDesc>
   <TM_EA_CrystInspectReady>Elemental aether: {0} ({1}%) — next pure crystal will infuse</TM_EA_CrystInspectReady>
   <TM_EA_CrystInspectLow>Elemental aether: {0} ({1}%) — below 25% threshold</TM_EA_CrystInspectLow>
   <TM_EA_CrystInspectPureOnly>Elemental aether: {0} ({1}%) — Pure only mode</TM_EA_CrystInspectPureOnly>
@@ -29,4 +29,19 @@
   <TM_EA_Set_EmitMult>Emission rate multiplier: x{0}</TM_EA_Set_EmitMult>
   <TM_EA_Set_Opacity>Overlay opacity: {0}%</TM_EA_Set_Opacity>
   <TM_EA_Set_Reset>Reset to defaults</TM_EA_Set_Reset>
+  <TM_EA_PumpAuto>Auto</TM_EA_PumpAuto>
+  <TM_EA_PumpOff>Off</TM_EA_PumpOff>
+  <TM_EA_PumpFilterBtn>Elemental: {0}</TM_EA_PumpFilterBtn>
+  <TM_EA_PumpFilterDesc>Choose which Elemental Aether (Pyro / Cryo / Storm / Gale) this pump extracts from surrounding cells and routes through Aether conduits to Crystallizers (direct crystal crafting) and open Outlets (exhaust outdoors or transfer to another room).</TM_EA_PumpFilterDesc>
+  <TM_EA_PumpInspectOff>Elemental extract [{0}]: disabled</TM_EA_PumpInspectOff>
+  <TM_EA_PumpInspectIdle>Elemental extract [{0}]: no elemental pocket nearby</TM_EA_PumpInspectIdle>
+  <TM_EA_PumpInspectReady>Elemental extract [{0}]: {1} detected (connect Crystallizer or open Outlet)</TM_EA_PumpInspectReady>
+  <TM_EA_PumpInspectActive>Elemental extract [{0}]: {1} ({2}/s) → {3} cryst, {4} outlet</TM_EA_PumpInspectActive>
+  <TM_EA_CrystBufferLine>Elemental chamber: {0} {1}% ({2} / {3})</TM_EA_CrystBufferLine>
+  <TM_EA_OutletFilterBtn>Element: {0}</TM_EA_OutletFilterBtn>
+  <TM_EA_OutletFilterDesc>Choose which Elemental Aether (Pyro / Cryo / Storm / Gale) this outlet may release. Blocked automatically when the main outlet filter is set to Pure mana only.</TM_EA_OutletFilterDesc>
+  <TM_EA_OutletInspectOff>Elemental vent [{0}]: disabled</TM_EA_OutletInspectOff>
+  <TM_EA_OutletInspectBlockedPure>Elemental vent [{0}]: blocked (Pure mana only)</TM_EA_OutletInspectBlockedPure>
+  <TM_EA_OutletInspectCap>Elemental vent [{0}]: indoor cap {1}%</TM_EA_OutletInspectCap>
+  <TM_EA_OutletInspectActive>Elemental vent [{0}]: ready</TM_EA_OutletInspectActive>
 </LanguageData>

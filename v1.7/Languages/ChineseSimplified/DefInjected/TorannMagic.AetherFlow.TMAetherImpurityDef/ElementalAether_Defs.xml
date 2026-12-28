@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_EA_Impurity_Fire.label>烈焰以太</TM_EA_Impurity_Fire.label>
+  <TM_EA_Impurity_Fire.description>由明火、火堆及高于40°C的房间散发的火焰元素以太。与寒霜以太接触时湮灭为蒸汽，并可在以太结晶器中凝结为烈焰以太水晶。</TM_EA_Impurity_Fire.description>
+  <TM_EA_Impurity_Frost.label>寒霜以太</TM_EA_Impurity_Frost.label>
+  <TM_EA_Impurity_Frost.description>在冷藏室（-5°C及以下）与暴风雪中凝结的冰霜元素以太。可延缓食物腐败，与烈焰以太湮灭为蒸汽，并凝结为寒霜以太水晶。</TM_EA_Impurity_Frost.description>
+  <TM_EA_Impurity_Lightning.label>雷霆以太</TM_EA_Impurity_Lightning.label>
+  <TM_EA_Impurity_Lightning.description>由雷击与奥术避雷针释放的静电以太。可加快反应并凝结为雷霆以太水晶。</TM_EA_Impurity_Lightning.description>
+  <TM_EA_Impurity_Gale.label>疾风以太</TM_EA_Impurity_Gale.label>
+  <TM_EA_Impurity_Gale.description>在户外强风中汇聚的风元素以太。可协助吹散瘴气、提高移速，并凝结为疾风以太水晶。</TM_EA_Impurity_Gale.description>
+</LanguageData>
